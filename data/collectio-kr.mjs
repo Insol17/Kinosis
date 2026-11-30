@@ -2,7 +2,7 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-11-29T00:41:28.503Z",
+  "updatedAt": "2026-11-30T01:26:04.134Z",
   "entries": [
     {
       "title": "용암의 집",
@@ -55,14 +55,19 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2010"
     },
     {
-      "title": "주말",
-      "creator": "Jean Luc Godard",
-      "year": "1967"
+      "title": "불안은 영혼을 잠식한다",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1974"
     },
     {
-      "title": "사계절의 상인",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1972"
+      "title": "비리디아나",
+      "creator": "Luis Buñuel",
+      "year": "1961"
+    },
+    {
+      "title": "키메라",
+      "creator": "Alice Rohrwacher",
+      "year": "2023"
     },
     {
       "title": "벌집의 정령",
@@ -70,14 +75,14 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1973"
     },
     {
-      "title": "사형수 탈옥하다",
+      "title": "아마도 악마가",
       "creator": "Robert Bresson",
-      "year": "1956"
+      "year": "1977"
     },
     {
-      "title": "국외자들",
-      "creator": "Jean Luc Godard",
-      "year": "1964"
+      "title": "잇츠 낫 미",
+      "creator": "Leos Carax",
+      "year": "2024"
     },
     {
       "title": "라탈랑트",
@@ -85,9 +90,9 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1934"
     },
     {
-      "title": "달콤한 인생",
-      "creator": "Federico Fellini",
-      "year": "1960"
+      "title": "체리 향기",
+      "creator": "Abbas Kiarostami",
+      "year": "1997"
     },
     {
       "title": "게임의 규칙",
@@ -100,9 +105,19 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1948"
     },
     {
-      "title": "불안은 영혼을 잠식한다",
+      "title": "국외자들",
+      "creator": "Jean Luc Godard",
+      "year": "1964"
+    },
+    {
+      "title": "주말",
+      "creator": "Jean Luc Godard",
+      "year": "1967"
+    },
+    {
+      "title": "사계절의 상인",
       "creator": "Rainer Werner Fassbinder",
-      "year": "1974"
+      "year": "1972"
     },
     {
       "title": "마리아 브라운의 결혼",
@@ -117,11 +132,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
     {
       "title": "클로즈 유어 아이즈",
       "creator": "Victor Erice",
-      "year": "2023"
-    },
-    {
-      "title": "키메라",
-      "creator": "Alice Rohrwacher",
       "year": "2023"
     },
     {
@@ -168,6 +178,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "프란체스코, 신의 어릿광대",
       "creator": "Roberto Rossellini",
       "year": "1950"
+    },
+    {
+      "title": "사형수 탈옥하다",
+      "creator": "Robert Bresson",
+      "year": "1956"
     },
     {
       "title": "절멸의 천사",
@@ -263,11 +278,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "올리브 나무 사이로",
       "creator": "Abbas Kiarostami",
       "year": "1991"
-    },
-    {
-      "title": "체리 향기",
-      "creator": "Abbas Kiarostami",
-      "year": "1997"
     },
     {
       "title": "텐",
@@ -390,11 +400,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1962"
     },
     {
-      "title": "비리디아나",
-      "creator": "Luis Buñuel",
-      "year": "1961"
-    },
-    {
       "title": "홀리 모터스",
       "creator": "Leos Carax",
       "year": "2012"
@@ -428,6 +433,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "베로니카의 이중생활",
       "creator": "Krzysztof Kieslowski",
       "year": "1991"
+    },
+    {
+      "title": "달콤한 인생",
+      "creator": "Federico Fellini",
+      "year": "1960"
     },
     {
       "title": "플랑드르",
