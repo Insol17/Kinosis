@@ -2,7 +2,7 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-11-30T01:26:04.134Z",
+  "updatedAt": "2026-12-01T08:59:09.234Z",
   "entries": [
     {
       "title": "용암의 집",
@@ -55,44 +55,29 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2010"
     },
     {
-      "title": "불안은 영혼을 잠식한다",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1974"
-    },
-    {
-      "title": "비리디아나",
-      "creator": "Luis Buñuel",
-      "year": "1961"
-    },
-    {
-      "title": "키메라",
-      "creator": "Alice Rohrwacher",
+      "title": "클로즈 유어 아이즈",
+      "creator": "Victor Erice",
       "year": "2023"
     },
     {
-      "title": "벌집의 정령",
-      "creator": "Victor Erice",
-      "year": "1973"
+      "title": "사계절의 상인",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1972"
     },
     {
-      "title": "아마도 악마가",
-      "creator": "Robert Bresson",
-      "year": "1977"
+      "title": "도레미파 소녀의 피가 끓는다",
+      "creator": "Kiyoshi Kurosawa",
+      "year": "1985"
     },
     {
-      "title": "잇츠 낫 미",
-      "creator": "Leos Carax",
-      "year": "2024"
+      "title": "옐라",
+      "creator": "Christian Petzold",
+      "year": "2007"
     },
     {
-      "title": "라탈랑트",
-      "creator": "Jean Vigo",
-      "year": "1934"
-    },
-    {
-      "title": "체리 향기",
-      "creator": "Abbas Kiarostami",
-      "year": "1997"
+      "title": "주말",
+      "creator": "Jean Luc Godard",
+      "year": "1967"
     },
     {
       "title": "게임의 규칙",
@@ -110,14 +95,9 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1964"
     },
     {
-      "title": "주말",
-      "creator": "Jean Luc Godard",
-      "year": "1967"
-    },
-    {
-      "title": "사계절의 상인",
+      "title": "불안은 영혼을 잠식한다",
       "creator": "Rainer Werner Fassbinder",
-      "year": "1972"
+      "year": "1974"
     },
     {
       "title": "마리아 브라운의 결혼",
@@ -130,8 +110,8 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2023"
     },
     {
-      "title": "클로즈 유어 아이즈",
-      "creator": "Victor Erice",
+      "title": "키메라",
+      "creator": "Alice Rohrwacher",
       "year": "2023"
     },
     {
@@ -168,6 +148,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "우리의 환대",
       "creator": "Our Hospitality",
       "year": "1923"
+    },
+    {
+      "title": "라탈랑트",
+      "creator": "Jean Vigo",
+      "year": "1934"
     },
     {
       "title": "토니",
@@ -280,6 +265,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1991"
     },
     {
+      "title": "체리 향기",
+      "creator": "Abbas Kiarostami",
+      "year": "1997"
+    },
+    {
       "title": "텐",
       "creator": "Abbas Kiarostami",
       "year": "2002"
@@ -315,6 +305,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2022"
     },
     {
+      "title": "벌집의 정령",
+      "creator": "Victor Erice",
+      "year": "1973"
+    },
+    {
       "title": "남쪽",
       "creator": "Víctor Erice",
       "year": "1983"
@@ -338,11 +333,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "바바라",
       "creator": "Christian Petzold",
       "year": "2012"
-    },
-    {
-      "title": "옐라",
-      "creator": "Christian Petzold",
-      "year": "2007"
     },
     {
       "title": "열망",
@@ -398,6 +388,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "5시부터 7시까지 클레오",
       "creator": "Agnes Varda",
       "year": "1962"
+    },
+    {
+      "title": "비리디아나",
+      "creator": "Luis Buñuel",
+      "year": "1961"
     },
     {
       "title": "홀리 모터스",
