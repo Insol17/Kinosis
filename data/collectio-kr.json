@@ -2,8 +2,13 @@
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-01T08:59:09.234Z",
+  "updatedAt": "2026-12-02T15:39:47.334Z",
   "entries": [
+    {
+      "title": "뼈",
+      "creator": "Pedro Costa",
+      "year": "1997"
+    },
     {
       "title": "용암의 집",
       "creator": "Pedro Costa",
@@ -50,34 +55,34 @@
       "year": "1966"
     },
     {
-      "title": "사랑을 카피하다",
-      "creator": "Abbas Kiarostami",
-      "year": "2010"
+      "title": "사형수 탈옥하다",
+      "creator": "Robert Bresson",
+      "year": "1956"
     },
     {
-      "title": "클로즈 유어 아이즈",
-      "creator": "Victor Erice",
+      "title": "키메라",
+      "creator": "Alice Rohrwacher",
       "year": "2023"
     },
     {
-      "title": "사계절의 상인",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1972"
-    },
-    {
-      "title": "도레미파 소녀의 피가 끓는다",
+      "title": "큐어",
       "creator": "Kiyoshi Kurosawa",
-      "year": "1985"
+      "year": "1997"
     },
     {
-      "title": "옐라",
-      "creator": "Christian Petzold",
-      "year": "2007"
+      "title": "리버풀",
+      "creator": "Lisandro Alonso",
+      "year": "2008"
     },
     {
       "title": "주말",
       "creator": "Jean Luc Godard",
       "year": "1967"
+    },
+    {
+      "title": "외로운 아내",
+      "creator": "Satyajit Ray",
+      "year": "1964"
     },
     {
       "title": "게임의 규칙",
@@ -95,6 +100,11 @@
       "year": "1964"
     },
     {
+      "title": "사계절의 상인",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1972"
+    },
+    {
       "title": "불안은 영혼을 잠식한다",
       "creator": "Rainer Werner Fassbinder",
       "year": "1974"
@@ -110,8 +120,8 @@
       "year": "2023"
     },
     {
-      "title": "키메라",
-      "creator": "Alice Rohrwacher",
+      "title": "클로즈 유어 아이즈",
+      "creator": "Victor Erice",
       "year": "2023"
     },
     {
@@ -165,11 +175,6 @@
       "year": "1950"
     },
     {
-      "title": "사형수 탈옥하다",
-      "creator": "Robert Bresson",
-      "year": "1956"
-    },
-    {
       "title": "절멸의 천사",
       "creator": "Luis Buñuel",
       "year": "1962"
@@ -178,11 +183,6 @@
       "title": "그리고 삶은 계속된다",
       "creator": "Abbas Kiarostami",
       "year": "1991"
-    },
-    {
-      "title": "큐어",
-      "creator": "Kiyoshi Kurosawa",
-      "year": "1997"
     },
     {
       "title": "노나",
@@ -275,6 +275,11 @@
       "year": "2002"
     },
     {
+      "title": "사랑을 카피하다",
+      "creator": "Abbas Kiarostami",
+      "year": "2010"
+    },
+    {
       "title": "바람이 우리를 데려다 주리라",
       "creator": "Abbas Kiarostami",
       "year": "1999"
@@ -333,6 +338,11 @@
       "title": "바바라",
       "creator": "Christian Petzold",
       "year": "2012"
+    },
+    {
+      "title": "옐라",
+      "creator": "Christian Petzold",
+      "year": "2007"
     },
     {
       "title": "열망",
@@ -518,11 +528,6 @@
       "title": "예수의 삶",
       "creator": "Bruno Dumont",
       "year": "1997"
-    },
-    {
-      "title": "외로운 아내",
-      "creator": "Satyajit Ray",
-      "year": "1964"
     },
     {
       "title": "대도시",
