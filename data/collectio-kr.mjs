@@ -2,7 +2,7 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-02T15:39:47.334Z",
+  "updatedAt": "2026-12-03T20:12:43.003Z",
   "entries": [
     {
       "title": "뼈",
@@ -55,34 +55,34 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1966"
     },
     {
-      "title": "사형수 탈옥하다",
-      "creator": "Robert Bresson",
-      "year": "1956"
-    },
-    {
-      "title": "키메라",
-      "creator": "Alice Rohrwacher",
+      "title": "클로즈 유어 아이즈",
+      "creator": "Victor Erice",
       "year": "2023"
     },
     {
-      "title": "큐어",
-      "creator": "Kiyoshi Kurosawa",
-      "year": "1997"
+      "title": "이제 다시 시작하려고 해",
+      "creator": "Jonas Trueba",
+      "year": "2024"
     },
     {
-      "title": "리버풀",
-      "creator": "Lisandro Alonso",
-      "year": "2008"
+      "title": "피닉스",
+      "creator": "Christian Petzold",
+      "year": "2014"
     },
     {
-      "title": "주말",
-      "creator": "Jean Luc Godard",
-      "year": "1967"
-    },
-    {
-      "title": "외로운 아내",
+      "title": "겁쟁이",
       "creator": "Satyajit Ray",
-      "year": "1964"
+      "year": "1965"
+    },
+    {
+      "title": "니스에 관하여",
+      "creator": "Jean Vigo",
+      "year": "1930"
+    },
+    {
+      "title": "벌집의 정령",
+      "creator": "Victor Erice",
+      "year": "1973"
     },
     {
       "title": "게임의 규칙",
@@ -98,6 +98,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "국외자들",
       "creator": "Jean Luc Godard",
       "year": "1964"
+    },
+    {
+      "title": "주말",
+      "creator": "Jean Luc Godard",
+      "year": "1967"
     },
     {
       "title": "사계절의 상인",
@@ -120,8 +125,8 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2023"
     },
     {
-      "title": "클로즈 유어 아이즈",
-      "creator": "Victor Erice",
+      "title": "키메라",
+      "creator": "Alice Rohrwacher",
       "year": "2023"
     },
     {
@@ -175,6 +180,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1950"
     },
     {
+      "title": "사형수 탈옥하다",
+      "creator": "Robert Bresson",
+      "year": "1956"
+    },
+    {
       "title": "절멸의 천사",
       "creator": "Luis Buñuel",
       "year": "1962"
@@ -183,6 +193,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "그리고 삶은 계속된다",
       "creator": "Abbas Kiarostami",
       "year": "1991"
+    },
+    {
+      "title": "큐어",
+      "creator": "Kiyoshi Kurosawa",
+      "year": "1997"
     },
     {
       "title": "노나",
@@ -310,11 +325,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2022"
     },
     {
-      "title": "벌집의 정령",
-      "creator": "Victor Erice",
-      "year": "1973"
-    },
-    {
       "title": "남쪽",
       "creator": "Víctor Erice",
       "year": "1983"
@@ -323,11 +333,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "운디네",
       "creator": "Christian Petzold",
       "year": "2020"
-    },
-    {
-      "title": "피닉스",
-      "creator": "Christian Petzold",
-      "year": "2014"
     },
     {
       "title": "트랜짓",
@@ -530,14 +535,14 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1997"
     },
     {
+      "title": "외로운 아내",
+      "creator": "Satyajit Ray",
+      "year": "1964"
+    },
+    {
       "title": "대도시",
       "creator": "Satyajit Ray",
       "year": "1963"
-    },
-    {
-      "title": "겁쟁이",
-      "creator": "Satyajit Ray",
-      "year": "1965"
     },
     {
       "title": "영웅",
