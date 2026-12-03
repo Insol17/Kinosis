@@ -68,7 +68,7 @@ window.KINOSIS_CURATIONS = {
             "runtime": 115,
             "overview": "이혼 후, 고향으로 내려온 유치원 교사 루카스는 새로운 여자친구를 사귀며 아들 마커스와 함께 하는 행복한 삶을 꿈꾸고 있다. 그러던 어느 날, 루카스를 둘러 싼 한 소녀의 사소한 거짓말이 전염병처럼 마을로 퍼지고, 억울한 누명을 쓰게 된 루카스는 마을 사람들의 불신과 집단적 폭력 속에서 자신의 삶을 지키기 위한 외로운 싸움을 시작한다.",
             "posterUrl": "https://image.tmdb.org/t/p/w500/7uhc5ZyeOFgGyCrXOe7sEUb9zj9.jpg",
-            "backdropUrl": "https://image.tmdb.org/t/p/w1280/jmVWlCZ8hRtmrQGbKXXFHsrSohp.jpg",
+            "backdropUrl": "https://image.tmdb.org/t/p/w1280/7zN7m5jEyrNxFYm2EbQJAZwAG5i.jpg",
             "source": "programme-snapshot",
             "detailLoaded": false
           }
@@ -1291,7 +1291,7 @@ window.KINOSIS_CURATIONS = {
             "detailLoaded": false
           }
         ],
-        "snapshotGeneratedAt": "2026-11-26T03:42:25.071Z"
+        "snapshotGeneratedAt": "2026-12-03T21:05:33.757Z"
       },
       "movies": [
         {
@@ -1776,7 +1776,7 @@ window.KINOSIS_CURATIONS = {
             "detailLoaded": false
           }
         ],
-        "snapshotGeneratedAt": "2026-11-26T03:42:25.082Z"
+        "snapshotGeneratedAt": "2026-12-03T21:05:33.981Z"
       },
       "movies": [
         {
@@ -2189,7 +2189,7 @@ window.KINOSIS_CURATIONS = {
             "detailLoaded": false
           }
         ],
-        "snapshotGeneratedAt": "2026-11-26T03:42:25.057Z"
+        "snapshotGeneratedAt": "2026-12-03T21:05:33.733Z"
       },
       "movies": [
         {
@@ -2613,7 +2613,7 @@ window.KINOSIS_CURATIONS = {
             "detailLoaded": false
           }
         ],
-        "snapshotGeneratedAt": "2026-11-26T03:42:25.038Z"
+        "snapshotGeneratedAt": "2026-12-03T21:05:33.704Z"
       },
       "movies": [
         {
