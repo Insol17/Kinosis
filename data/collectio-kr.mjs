@@ -2,7 +2,7 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-05T01:53:40.849Z",
+  "updatedAt": "2026-12-06T01:00:16.040Z",
   "entries": [
     {
       "title": "뼈",
@@ -55,39 +55,24 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1966"
     },
     {
-      "title": "클로즈 유어 아이즈",
-      "creator": "Victor Erice",
-      "year": "2023"
-    },
-    {
       "title": "사형수 탈옥하다",
       "creator": "Robert Bresson",
       "year": "1956"
     },
     {
-      "title": "주말",
-      "creator": "Jean Luc Godard",
-      "year": "1967"
-    },
-    {
-      "title": "체리 향기",
-      "creator": "Abbas Kiarostami",
-      "year": "1997"
-    },
-    {
-      "title": "키메라",
-      "creator": "Alice Rohrwacher",
+      "title": "클로즈 유어 아이즈",
+      "creator": "Victor Erice",
       "year": "2023"
     },
     {
-      "title": "도레미파 소녀의 피가 끓는다",
-      "creator": "Kiyoshi Kurosawa",
-      "year": "1985"
+      "title": "아마도 악마가",
+      "creator": "Robert Bresson",
+      "year": "1977"
     },
     {
-      "title": "어파이어",
-      "creator": "Christian Petzold",
-      "year": "2023"
+      "title": "잇츠 낫 미",
+      "creator": "Leos Carax",
+      "year": "2024"
     },
     {
       "title": "게임의 규칙",
@@ -105,6 +90,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1964"
     },
     {
+      "title": "주말",
+      "creator": "Jean Luc Godard",
+      "year": "1967"
+    },
+    {
       "title": "사계절의 상인",
       "creator": "Rainer Werner Fassbinder",
       "year": "1972"
@@ -118,6 +108,16 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "마리아 브라운의 결혼",
       "creator": "Rainer Werner Fassbinder",
       "year": "1979"
+    },
+    {
+      "title": "어파이어",
+      "creator": "Christian Petzold",
+      "year": "2023"
+    },
+    {
+      "title": "키메라",
+      "creator": "Alice Rohrwacher",
+      "year": "2023"
     },
     {
       "title": "노 베어스",
@@ -263,6 +263,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "올리브 나무 사이로",
       "creator": "Abbas Kiarostami",
       "year": "1991"
+    },
+    {
+      "title": "체리 향기",
+      "creator": "Abbas Kiarostami",
+      "year": "1997"
     },
     {
       "title": "텐",
