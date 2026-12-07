@@ -2,7 +2,7 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-06T01:00:16.040Z",
+  "updatedAt": "2026-12-07T01:16:09.845Z",
   "entries": [
     {
       "title": "뼈",
@@ -55,29 +55,44 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1966"
     },
     {
-      "title": "사형수 탈옥하다",
-      "creator": "Robert Bresson",
-      "year": "1956"
+      "title": "릴 퀸퀸(에피소드 1): 인간 짐승",
+      "creator": "Bruno Dumont",
+      "year": "2014"
     },
     {
-      "title": "클로즈 유어 아이즈",
-      "creator": "Victor Erice",
-      "year": "2023"
+      "title": "릴 퀸퀸(에피소드 2): 악의 심장부",
+      "creator": "Bruno Dumont",
+      "year": "2014"
     },
     {
-      "title": "아마도 악마가",
-      "creator": "Robert Bresson",
-      "year": "1977"
+      "title": "우리의 환대",
+      "creator": "Our Hospitality",
+      "year": "1923"
     },
     {
-      "title": "잇츠 낫 미",
-      "creator": "Leos Carax",
-      "year": "2024"
+      "title": "R.M.N.",
+      "creator": "Cristian Mungiu",
+      "year": "2022"
+    },
+    {
+      "title": "리버풀",
+      "creator": "Lisandro Alonso",
+      "year": "2008"
     },
     {
       "title": "게임의 규칙",
       "creator": "Jean Renoir",
       "year": "1939"
+    },
+    {
+      "title": "릴 퀸퀸(에피소드 3): 악마의 화신",
+      "creator": "Bruno Dumont",
+      "year": "2014"
+    },
+    {
+      "title": "릴 퀸퀸(에피소드 4): 알라신은 위대하다!",
+      "creator": "Bruno Dumont",
+      "year": "2014"
     },
     {
       "title": "자전거 도둑",
@@ -112,6 +127,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
     {
       "title": "어파이어",
       "creator": "Christian Petzold",
+      "year": "2023"
+    },
+    {
+      "title": "클로즈 유어 아이즈",
+      "creator": "Victor Erice",
       "year": "2023"
     },
     {
@@ -150,11 +170,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1967"
     },
     {
-      "title": "우리의 환대",
-      "creator": "Our Hospitality",
-      "year": "1923"
-    },
-    {
       "title": "라탈랑트",
       "creator": "Jean Vigo",
       "year": "1934"
@@ -168,6 +183,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "프란체스코, 신의 어릿광대",
       "creator": "Roberto Rossellini",
       "year": "1950"
+    },
+    {
+      "title": "사형수 탈옥하다",
+      "creator": "Robert Bresson",
+      "year": "1956"
     },
     {
       "title": "절멸의 천사",
@@ -420,11 +440,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1994"
     },
     {
-      "title": "R.M.N.",
-      "creator": "Cristian Mungiu",
-      "year": "2022"
-    },
-    {
       "title": "더 원더스",
       "creator": "Alice Rohrwacher",
       "year": "2014"
@@ -498,26 +513,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "퀴스터스 부인의 천국 여행",
       "creator": "Rainer Werner Fassbinder",
       "year": "1975"
-    },
-    {
-      "title": "릴 퀸퀸(에피소드 1): 인간 짐승",
-      "creator": "Bruno Dumont",
-      "year": "2014"
-    },
-    {
-      "title": "릴 퀸퀸(에피소드 2): 악의 심장부",
-      "creator": "Bruno Dumont",
-      "year": "2014"
-    },
-    {
-      "title": "릴 퀸퀸(에피소드 3): 악마의 화신",
-      "creator": "Bruno Dumont",
-      "year": "2014"
-    },
-    {
-      "title": "릴 퀸퀸(에피소드 4): 알라신은 위대하다!",
-      "creator": "Bruno Dumont",
-      "year": "2014"
     },
     {
       "title": "하데비치",
