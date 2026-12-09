@@ -2,7 +2,7 @@
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-08T06:28:07.086Z",
+  "updatedAt": "2026-12-09T04:08:34.851Z",
   "entries": [
     {
       "title": "뼈",
@@ -55,8 +55,28 @@
       "year": "1966"
     },
     {
+      "title": "불안은 영혼을 잠식한다",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1974"
+    },
+    {
+      "title": "리버풀",
+      "creator": "Lisandro Alonso",
+      "year": "2008"
+    },
+    {
+      "title": "일곱 번의 기회",
+      "creator": "Seven Chances",
+      "year": "1925"
+    },
+    {
       "title": "키메라",
       "creator": "Alice Rohrwacher",
+      "year": "2023"
+    },
+    {
+      "title": "클로즈 유어 아이즈",
+      "creator": "Victor Erice",
       "year": "2023"
     },
     {
@@ -65,14 +85,14 @@
       "year": "2014"
     },
     {
-      "title": "주말",
-      "creator": "Jean Luc Godard",
-      "year": "1967"
+      "title": "트랜짓",
+      "creator": "Christian Petzold",
+      "year": "2018"
     },
     {
-      "title": "수집가",
-      "creator": "Eric Rohmer",
-      "year": "1967"
+      "title": "아마도 악마가",
+      "creator": "Robert Bresson",
+      "year": "1977"
     },
     {
       "title": "게임의 규칙",
@@ -90,14 +110,14 @@
       "year": "1964"
     },
     {
+      "title": "주말",
+      "creator": "Jean Luc Godard",
+      "year": "1967"
+    },
+    {
       "title": "사계절의 상인",
       "creator": "Rainer Werner Fassbinder",
       "year": "1972"
-    },
-    {
-      "title": "불안은 영혼을 잠식한다",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1974"
     },
     {
       "title": "마리아 브라운의 결혼",
@@ -107,11 +127,6 @@
     {
       "title": "어파이어",
       "creator": "Christian Petzold",
-      "year": "2023"
-    },
-    {
-      "title": "클로즈 유어 아이즈",
-      "creator": "Victor Erice",
       "year": "2023"
     },
     {
@@ -323,11 +338,6 @@
       "title": "운디네",
       "creator": "Christian Petzold",
       "year": "2020"
-    },
-    {
-      "title": "트랜짓",
-      "creator": "Christian Petzold",
-      "year": "2018"
     },
     {
       "title": "바바라",
