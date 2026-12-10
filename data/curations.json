@@ -295,7 +295,7 @@
             "directorId": "1032",
             "runtime": 114,
             "overview": "전쟁에서 돌아온 트래비스는 불면증을 견디기 위해 뉴욕의 야간 택시 운전사가 되어 밤거리를 돌아다닌다. 손님들을 태우고 도시를 오가지만 누구와도 가까워지지 못하고, 매일 마주치는 범죄와 타락에 대한 혐오만 일기에 쌓인다. 선거운동 사무실에서 일하는 벳시에게 호감을 느껴 다가가지만, 사람들과 어울리기 서툰 그는 관계를 이어가지 못한다. 거리에서 성매매에 내몰린 어린 아이리스가 눈에 들어오자, 트래비스는 그녀를 그곳에서 벗어나게 해야 한다고 생각한다. 타인과 연결되려는 시도가 어긋날수록 자신의 분노를 정의라고 믿기 시작한 그는 몸을 단련하고 무기를 구하며 행동할 준비를 한다. 차창 너머의 세상을 바꾸겠다는 확신 속에서, 외로운 운전사의 시선은 점점 위험한 방향으로 좁아진다.",
-            "posterUrl": "https://image.tmdb.org/t/p/w500/d1nCdEFKDPSAcfUcUJ3xOnA3tRZ.jpg",
+            "posterUrl": "https://image.tmdb.org/t/p/w500/8eF3IX0uc6jlivtDDKtUIX65DnC.jpg",
             "backdropUrl": "https://image.tmdb.org/t/p/w1280/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg",
             "source": "programme-snapshot",
             "detailLoaded": false
@@ -505,7 +505,7 @@
             "runtime": 104,
             "overview": "지중해의 뜨거운 태양, 카프리섬의 푸른 바다. 극작가 폴은 영화 '오디세이'의 대본 일을 맡으며 자신의 아름다운 아내 카미유를 영화 제작자에게 소개한다.",
             "posterUrl": "https://image.tmdb.org/t/p/w500/2w6C65VGURrfKbUze8pwT5Kewil.jpg",
-            "backdropUrl": "https://image.tmdb.org/t/p/w1280/3CPo0qqDm2nGUS276iDyNbEWhKQ.jpg",
+            "backdropUrl": "https://image.tmdb.org/t/p/w1280/afxEiYxANGG88xXVYpNtAHFzTIV.jpg",
             "source": "programme-snapshot",
             "detailLoaded": false
           }
@@ -1006,21 +1006,6 @@
             "detailLoaded": false
           },
           {
-            "id": "126004",
-            "title": "Five Dedicated to Ozu",
-            "originalTitle": "Five Dedicated to Ozu",
-            "year": "2003",
-            "releaseDate": "2003-12-10",
-            "director": "아바스 키아로스타미",
-            "directorId": "119294",
-            "runtime": 0,
-            "overview": "",
-            "posterUrl": "https://image.tmdb.org/t/p/w500/cdXmKuvjz4YEwcQWYbkxnMIif8q.jpg",
-            "backdropUrl": "https://image.tmdb.org/t/p/w1280/xdBZoLvsrPprtj1IJOKaKxCNObz.jpg",
-            "source": "director-snapshot",
-            "detailLoaded": false
-          },
-          {
             "id": "121102",
             "title": "10 온 텐",
             "originalTitle": "10 on Ten",
@@ -1289,9 +1274,24 @@
             "backdropUrl": null,
             "source": "director-snapshot",
             "detailLoaded": false
+          },
+          {
+            "id": "126004",
+            "title": "Five Dedicated to Ozu",
+            "originalTitle": "Five Dedicated to Ozu",
+            "year": "2019",
+            "releaseDate": "2019-08-10",
+            "director": "아바스 키아로스타미",
+            "directorId": "119294",
+            "runtime": 0,
+            "overview": "",
+            "posterUrl": "https://image.tmdb.org/t/p/w500/cdXmKuvjz4YEwcQWYbkxnMIif8q.jpg",
+            "backdropUrl": "https://image.tmdb.org/t/p/w1280/xdBZoLvsrPprtj1IJOKaKxCNObz.jpg",
+            "source": "director-snapshot",
+            "detailLoaded": false
           }
         ],
-        "snapshotGeneratedAt": "2026-12-03T21:05:33.757Z"
+        "snapshotGeneratedAt": "2026-12-10T09:52:49.206Z"
       },
       "movies": [
         {
@@ -1776,7 +1776,7 @@
             "detailLoaded": false
           }
         ],
-        "snapshotGeneratedAt": "2026-12-03T21:05:33.981Z"
+        "snapshotGeneratedAt": "2026-12-10T09:52:49.226Z"
       },
       "movies": [
         {
@@ -2189,7 +2189,7 @@
             "detailLoaded": false
           }
         ],
-        "snapshotGeneratedAt": "2026-12-03T21:05:33.733Z"
+        "snapshotGeneratedAt": "2026-12-10T09:52:49.189Z"
       },
       "movies": [
         {
@@ -2613,7 +2613,7 @@
             "detailLoaded": false
           }
         ],
-        "snapshotGeneratedAt": "2026-12-03T21:05:33.704Z"
+        "snapshotGeneratedAt": "2026-12-10T09:52:49.149Z"
       },
       "movies": [
         {

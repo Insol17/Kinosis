@@ -402,19 +402,6 @@
         "overview": "이란의 테헤란에서 운전기사로 일하는 한 여성과 그녀의 차에 탄 10명의 승객과의 10개의 대화를 담은 다큐멘터리 작품. 그녀의 아들, 바람난 신부, 매춘부, 종교적 순례길에 오른 여인 등등 다양한 삶을 살고 있지만 종종 묵시당했던 사람들의 이야기를 통해 삶과 감정에 새로운 활력을 불어넣게 된다."
       },
       {
-        "id": "126004",
-        "title": "Five Dedicated to Ozu",
-        "originalTitle": "Five Dedicated to Ozu",
-        "year": "2003",
-        "releaseDate": "2003-12-10",
-        "director": "아바스 키아로스타미",
-        "directorId": "119294",
-        "runtime": null,
-        "posterUrl": "https://image.tmdb.org/t/p/w500/cdXmKuvjz4YEwcQWYbkxnMIif8q.jpg",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/xdBZoLvsrPprtj1IJOKaKxCNObz.jpg",
-        "overview": ""
-      },
-      {
         "id": "121102",
         "title": "10 온 텐",
         "originalTitle": "10 on Ten",
@@ -647,9 +634,22 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/j83Ghd0YOqrUJVhbIa9goRF1Pr3.jpg",
         "backdropUrl": null,
         "overview": ""
+      },
+      {
+        "id": "126004",
+        "title": "Five Dedicated to Ozu",
+        "originalTitle": "Five Dedicated to Ozu",
+        "year": "2019",
+        "releaseDate": "2019-08-10",
+        "director": "아바스 키아로스타미",
+        "directorId": "119294",
+        "runtime": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/cdXmKuvjz4YEwcQWYbkxnMIif8q.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/xdBZoLvsrPprtj1IJOKaKxCNObz.jpg",
+        "overview": ""
       }
     ],
-    "snapshotGeneratedAt": "2026-12-03T21:05:33.757Z"
+    "snapshotGeneratedAt": "2026-12-10T09:52:49.206Z"
   },
   "kind": "director-archive",
   "movies": [
