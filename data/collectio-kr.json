@@ -2,7 +2,7 @@
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-10T08:20:38.472Z",
+  "updatedAt": "2026-12-11T09:46:22.394Z",
   "entries": [
     {
       "title": "뼈",
@@ -55,9 +55,19 @@
       "year": "1966"
     },
     {
-      "title": "네스트",
-      "creator": "Hlynur Palmason",
-      "year": "2022"
+      "title": "트랜짓",
+      "creator": "Christian Petzold",
+      "year": "2018"
+    },
+    {
+      "title": "사형대의 엘리베이터",
+      "creator": "Louis Malle",
+      "year": "1958"
+    },
+    {
+      "title": "클로즈 유어 아이즈",
+      "creator": "Victor Erice",
+      "year": "2023"
     },
     {
       "title": "어파이어",
@@ -70,34 +80,24 @@
       "year": "2014"
     },
     {
-      "title": "클로즈 유어 아이즈",
-      "creator": "Victor Erice",
+      "title": "불안은 영혼을 잠식한다",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1974"
+    },
+    {
+      "title": "프랑스",
+      "creator": "Bruno Dumont",
+      "year": "2021"
+    },
+    {
+      "title": "키메라",
+      "creator": "Alice Rohrwacher",
       "year": "2023"
     },
     {
       "title": "벌집의 정령",
       "creator": "Victor Erice",
       "year": "1973"
-    },
-    {
-      "title": "불안은 영혼을 잠식한다",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1974"
-    },
-    {
-      "title": "이제 다시 시작하려고 해",
-      "creator": "Jonas Trueba",
-      "year": "2024"
-    },
-    {
-      "title": "큐어",
-      "creator": "Kiyoshi Kurosawa",
-      "year": "1997"
-    },
-    {
-      "title": "릴 퀸퀸(에피소드 1): 인간 짐승",
-      "creator": "Bruno Dumont",
-      "year": "2014"
     },
     {
       "title": "게임의 규칙",
@@ -130,11 +130,6 @@
       "year": "1979"
     },
     {
-      "title": "키메라",
-      "creator": "Alice Rohrwacher",
-      "year": "2023"
-    },
-    {
       "title": "노 베어스",
       "creator": "Jafar Panahi",
       "year": "2022"
@@ -148,11 +143,6 @@
       "title": "지하실의 멜로디",
       "creator": "Henri Verneuil",
       "year": "1963"
-    },
-    {
-      "title": "사형대의 엘리베이터",
-      "creator": "Louis Malle",
-      "year": "1958"
     },
     {
       "title": "소매치기",
@@ -198,6 +188,11 @@
       "title": "그리고 삶은 계속된다",
       "creator": "Abbas Kiarostami",
       "year": "1991"
+    },
+    {
+      "title": "큐어",
+      "creator": "Kiyoshi Kurosawa",
+      "year": "1997"
     },
     {
       "title": "노나",
@@ -335,11 +330,6 @@
       "year": "2020"
     },
     {
-      "title": "트랜짓",
-      "creator": "Christian Petzold",
-      "year": "2018"
-    },
-    {
       "title": "바바라",
       "creator": "Christian Petzold",
       "year": "2012"
@@ -393,11 +383,6 @@
       "title": "우리는 함께 늙지 않는다",
       "creator": "Maurice Pialat",
       "year": "1972"
-    },
-    {
-      "title": "프랑스",
-      "creator": "Bruno Dumont",
-      "year": "2021"
     },
     {
       "title": "5시부터 7시까지 클레오",
@@ -503,6 +488,11 @@
       "title": "퀴스터스 부인의 천국 여행",
       "creator": "Rainer Werner Fassbinder",
       "year": "1975"
+    },
+    {
+      "title": "릴 퀸퀸(에피소드 1): 인간 짐승",
+      "creator": "Bruno Dumont",
+      "year": "2014"
     },
     {
       "title": "릴 퀸퀸(에피소드 2): 악의 심장부",
