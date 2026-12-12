@@ -2,8 +2,43 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-11T09:46:22.394Z",
+  "updatedAt": "2026-12-12T10:10:06.672Z",
   "entries": [
+    {
+      "title": "홀리 모터스",
+      "creator": "Leos Carax",
+      "year": "2012"
+    },
+    {
+      "title": "녹색광선",
+      "creator": "Eric Rohmer",
+      "year": "1986"
+    },
+    {
+      "title": "쇼아 1부",
+      "creator": "Claude Lanzmann",
+      "year": "1985"
+    },
+    {
+      "title": "쇼아 2부",
+      "creator": "Claude Lanzmann",
+      "year": "1985"
+    },
+    {
+      "title": "엄마와 창녀",
+      "creator": "Jean Eustache",
+      "year": "1973"
+    },
+    {
+      "title": "5시부터 7시까지 클레오",
+      "creator": "Agnes Varda",
+      "year": "1962"
+    },
+    {
+      "title": "달콤한 인생",
+      "creator": "Federico Fellini",
+      "year": "1960"
+    },
     {
       "title": "뼈",
       "creator": "Pedro Costa",
@@ -55,14 +90,14 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1966"
     },
     {
-      "title": "트랜짓",
-      "creator": "Christian Petzold",
-      "year": "2018"
+      "title": "라탈랑트",
+      "creator": "Jean Vigo",
+      "year": "1934"
     },
     {
-      "title": "사형대의 엘리베이터",
-      "creator": "Louis Malle",
-      "year": "1958"
+      "title": "사계절의 상인",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1972"
     },
     {
       "title": "클로즈 유어 아이즈",
@@ -75,29 +110,24 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2023"
     },
     {
-      "title": "피닉스",
-      "creator": "Christian Petzold",
-      "year": "2014"
-    },
-    {
-      "title": "불안은 영혼을 잠식한다",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1974"
-    },
-    {
       "title": "프랑스",
       "creator": "Bruno Dumont",
       "year": "2021"
     },
     {
-      "title": "키메라",
-      "creator": "Alice Rohrwacher",
-      "year": "2023"
+      "title": "유령",
+      "creator": "Christian Petzold",
+      "year": "2005"
     },
     {
-      "title": "벌집의 정령",
-      "creator": "Victor Erice",
-      "year": "1973"
+      "title": "남쪽",
+      "creator": "Víctor Erice",
+      "year": "1983"
+    },
+    {
+      "title": "사형대의 엘리베이터",
+      "creator": "Louis Malle",
+      "year": "1958"
     },
     {
       "title": "게임의 규칙",
@@ -120,14 +150,19 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1967"
     },
     {
-      "title": "사계절의 상인",
+      "title": "불안은 영혼을 잠식한다",
       "creator": "Rainer Werner Fassbinder",
-      "year": "1972"
+      "year": "1974"
     },
     {
       "title": "마리아 브라운의 결혼",
       "creator": "Rainer Werner Fassbinder",
       "year": "1979"
+    },
+    {
+      "title": "키메라",
+      "creator": "Alice Rohrwacher",
+      "year": "2023"
     },
     {
       "title": "노 베어스",
@@ -158,11 +193,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "우리의 환대",
       "creator": "Our Hospitality",
       "year": "1923"
-    },
-    {
-      "title": "라탈랑트",
-      "creator": "Jean Vigo",
-      "year": "1934"
     },
     {
       "title": "토니",
@@ -300,11 +330,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1953"
     },
     {
-      "title": "녹색광선",
-      "creator": "Eric Rohmer",
-      "year": "1986"
-    },
-    {
       "title": "세 가지 색: 블루",
       "creator": "Krzysztof Kieslowski",
       "year": "1993"
@@ -320,14 +345,24 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2022"
     },
     {
-      "title": "남쪽",
-      "creator": "Víctor Erice",
-      "year": "1983"
+      "title": "벌집의 정령",
+      "creator": "Victor Erice",
+      "year": "1973"
     },
     {
       "title": "운디네",
       "creator": "Christian Petzold",
       "year": "2020"
+    },
+    {
+      "title": "피닉스",
+      "creator": "Christian Petzold",
+      "year": "2014"
+    },
+    {
+      "title": "트랜짓",
+      "creator": "Christian Petzold",
+      "year": "2018"
     },
     {
       "title": "바바라",
@@ -348,11 +383,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "내가 속한 나라",
       "creator": "Christian Petzold",
       "year": "2000"
-    },
-    {
-      "title": "유령",
-      "creator": "Christian Petzold",
-      "year": "2005"
     },
     {
       "title": "볼프스부르크",
@@ -385,24 +415,9 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1972"
     },
     {
-      "title": "5시부터 7시까지 클레오",
-      "creator": "Agnes Varda",
-      "year": "1962"
-    },
-    {
       "title": "비리디아나",
       "creator": "Luis Buñuel",
       "year": "1961"
-    },
-    {
-      "title": "홀리 모터스",
-      "creator": "Leos Carax",
-      "year": "2012"
-    },
-    {
-      "title": "엄마와 창녀",
-      "creator": "Jean Eustache",
-      "year": "1973"
     },
     {
       "title": "세 가지 색: 레드",
@@ -428,11 +443,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "베로니카의 이중생활",
       "creator": "Krzysztof Kieslowski",
       "year": "1991"
-    },
-    {
-      "title": "달콤한 인생",
-      "creator": "Federico Fellini",
-      "year": "1960"
     },
     {
       "title": "플랑드르",
