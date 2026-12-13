@@ -2,7 +2,7 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-12T10:10:06.672Z",
+  "updatedAt": "2026-12-13T07:59:36.658Z",
   "entries": [
     {
       "title": "홀리 모터스",
@@ -90,14 +90,14 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1966"
     },
     {
+      "title": "키메라",
+      "creator": "Alice Rohrwacher",
+      "year": "2023"
+    },
+    {
       "title": "라탈랑트",
       "creator": "Jean Vigo",
       "year": "1934"
-    },
-    {
-      "title": "사계절의 상인",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1972"
     },
     {
       "title": "클로즈 유어 아이즈",
@@ -110,24 +110,29 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2023"
     },
     {
-      "title": "프랑스",
-      "creator": "Bruno Dumont",
-      "year": "2021"
+      "title": "마리아 브라운의 결혼",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1979"
     },
     {
-      "title": "유령",
-      "creator": "Christian Petzold",
-      "year": "2005"
+      "title": "국외자들",
+      "creator": "Jean Luc Godard",
+      "year": "1964"
     },
     {
-      "title": "남쪽",
-      "creator": "Víctor Erice",
-      "year": "1983"
+      "title": "노 베어스",
+      "creator": "Jafar Panahi",
+      "year": "2022"
     },
     {
       "title": "사형대의 엘리베이터",
       "creator": "Louis Malle",
       "year": "1958"
+    },
+    {
+      "title": "체리 향기",
+      "creator": "Abbas Kiarostami",
+      "year": "1997"
     },
     {
       "title": "게임의 규칙",
@@ -140,34 +145,19 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1948"
     },
     {
-      "title": "국외자들",
-      "creator": "Jean Luc Godard",
-      "year": "1964"
-    },
-    {
       "title": "주말",
       "creator": "Jean Luc Godard",
       "year": "1967"
     },
     {
+      "title": "사계절의 상인",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1972"
+    },
+    {
       "title": "불안은 영혼을 잠식한다",
       "creator": "Rainer Werner Fassbinder",
       "year": "1974"
-    },
-    {
-      "title": "마리아 브라운의 결혼",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1979"
-    },
-    {
-      "title": "키메라",
-      "creator": "Alice Rohrwacher",
-      "year": "2023"
-    },
-    {
-      "title": "노 베어스",
-      "creator": "Jafar Panahi",
-      "year": "2022"
     },
     {
       "title": "그랜드 투어",
@@ -305,11 +295,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1991"
     },
     {
-      "title": "체리 향기",
-      "creator": "Abbas Kiarostami",
-      "year": "1997"
-    },
-    {
       "title": "텐",
       "creator": "Abbas Kiarostami",
       "year": "2002"
@@ -350,6 +335,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1973"
     },
     {
+      "title": "남쪽",
+      "creator": "Víctor Erice",
+      "year": "1983"
+    },
+    {
       "title": "운디네",
       "creator": "Christian Petzold",
       "year": "2020"
@@ -385,6 +375,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2000"
     },
     {
+      "title": "유령",
+      "creator": "Christian Petzold",
+      "year": "2005"
+    },
+    {
       "title": "볼프스부르크",
       "creator": "Christian Petzold",
       "year": "2003"
@@ -413,6 +408,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "우리는 함께 늙지 않는다",
       "creator": "Maurice Pialat",
       "year": "1972"
+    },
+    {
+      "title": "프랑스",
+      "creator": "Bruno Dumont",
+      "year": "2021"
     },
     {
       "title": "비리디아나",
