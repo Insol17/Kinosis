@@ -2,7 +2,7 @@
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-13T07:59:36.658Z",
+  "updatedAt": "2026-12-14T08:37:46.115Z",
   "entries": [
     {
       "title": "홀리 모터스",
@@ -90,14 +90,9 @@
       "year": "1966"
     },
     {
-      "title": "키메라",
-      "creator": "Alice Rohrwacher",
-      "year": "2023"
-    },
-    {
-      "title": "라탈랑트",
-      "creator": "Jean Vigo",
-      "year": "1934"
+      "title": "내 친구의 집은 어디인가",
+      "creator": "Abbas Kiarostami",
+      "year": "1987"
     },
     {
       "title": "클로즈 유어 아이즈",
@@ -105,19 +100,14 @@
       "year": "2023"
     },
     {
-      "title": "어파이어",
+      "title": "피닉스",
       "creator": "Christian Petzold",
-      "year": "2023"
+      "year": "2014"
     },
     {
-      "title": "마리아 브라운의 결혼",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1979"
-    },
-    {
-      "title": "국외자들",
-      "creator": "Jean Luc Godard",
-      "year": "1964"
+      "title": "운디네",
+      "creator": "Christian Petzold",
+      "year": "2020"
     },
     {
       "title": "노 베어스",
@@ -130,9 +120,9 @@
       "year": "1958"
     },
     {
-      "title": "체리 향기",
-      "creator": "Abbas Kiarostami",
-      "year": "1997"
+      "title": "제자리에 있는 건 없다",
+      "creator": "Burak ÇEVIK",
+      "year": "2024"
     },
     {
       "title": "게임의 규칙",
@@ -143,6 +133,11 @@
       "title": "자전거 도둑",
       "creator": "Vittorio De Sica",
       "year": "1948"
+    },
+    {
+      "title": "국외자들",
+      "creator": "Jean Luc Godard",
+      "year": "1964"
     },
     {
       "title": "주말",
@@ -158,6 +153,21 @@
       "title": "불안은 영혼을 잠식한다",
       "creator": "Rainer Werner Fassbinder",
       "year": "1974"
+    },
+    {
+      "title": "마리아 브라운의 결혼",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1979"
+    },
+    {
+      "title": "어파이어",
+      "creator": "Christian Petzold",
+      "year": "2023"
+    },
+    {
+      "title": "키메라",
+      "creator": "Alice Rohrwacher",
+      "year": "2023"
     },
     {
       "title": "그랜드 투어",
@@ -183,6 +193,11 @@
       "title": "우리의 환대",
       "creator": "Our Hospitality",
       "year": "1923"
+    },
+    {
+      "title": "라탈랑트",
+      "creator": "Jean Vigo",
+      "year": "1934"
     },
     {
       "title": "토니",
@@ -265,11 +280,6 @@
       "year": "2024"
     },
     {
-      "title": "제자리에 있는 건 없다",
-      "creator": "Burak ÇEVIK",
-      "year": "2024"
-    },
-    {
       "title": "경험",
       "creator": "Abbas Kiarostami",
       "year": "1973"
@@ -285,14 +295,14 @@
       "year": "1974"
     },
     {
-      "title": "내 친구의 집은 어디인가",
-      "creator": "Abbas Kiarostami",
-      "year": "1987"
-    },
-    {
       "title": "올리브 나무 사이로",
       "creator": "Abbas Kiarostami",
       "year": "1991"
+    },
+    {
+      "title": "체리 향기",
+      "creator": "Abbas Kiarostami",
+      "year": "1997"
     },
     {
       "title": "텐",
@@ -338,16 +348,6 @@
       "title": "남쪽",
       "creator": "Víctor Erice",
       "year": "1983"
-    },
-    {
-      "title": "운디네",
-      "creator": "Christian Petzold",
-      "year": "2020"
-    },
-    {
-      "title": "피닉스",
-      "creator": "Christian Petzold",
-      "year": "2014"
     },
     {
       "title": "트랜짓",
