@@ -2,7 +2,7 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-14T08:37:46.115Z",
+  "updatedAt": "2026-12-15T14:42:17.654Z",
   "entries": [
     {
       "title": "홀리 모터스",
@@ -90,39 +90,34 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1966"
     },
     {
-      "title": "내 친구의 집은 어디인가",
-      "creator": "Abbas Kiarostami",
-      "year": "1987"
-    },
-    {
-      "title": "클로즈 유어 아이즈",
-      "creator": "Victor Erice",
-      "year": "2023"
-    },
-    {
       "title": "피닉스",
       "creator": "Christian Petzold",
       "year": "2014"
     },
     {
-      "title": "운디네",
-      "creator": "Christian Petzold",
-      "year": "2020"
+      "title": "국외자들",
+      "creator": "Jean Luc Godard",
+      "year": "1964"
     },
     {
-      "title": "노 베어스",
-      "creator": "Jafar Panahi",
+      "title": "리버풀",
+      "creator": "Lisandro Alonso",
+      "year": "2008"
+    },
+    {
+      "title": "중국식 룰렛",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1976"
+    },
+    {
+      "title": "와서 직접 봐봐",
+      "creator": "Jonas Trueba",
       "year": "2022"
     },
     {
-      "title": "사형대의 엘리베이터",
-      "creator": "Louis Malle",
-      "year": "1958"
-    },
-    {
-      "title": "제자리에 있는 건 없다",
-      "creator": "Burak ÇEVIK",
-      "year": "2024"
+      "title": "그리고 삶은 계속된다",
+      "creator": "Abbas Kiarostami",
+      "year": "1991"
     },
     {
       "title": "게임의 규칙",
@@ -133,11 +128,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "자전거 도둑",
       "creator": "Vittorio De Sica",
       "year": "1948"
-    },
-    {
-      "title": "국외자들",
-      "creator": "Jean Luc Godard",
-      "year": "1964"
     },
     {
       "title": "주말",
@@ -165,9 +155,19 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2023"
     },
     {
+      "title": "클로즈 유어 아이즈",
+      "creator": "Victor Erice",
+      "year": "2023"
+    },
+    {
       "title": "키메라",
       "creator": "Alice Rohrwacher",
       "year": "2023"
+    },
+    {
+      "title": "노 베어스",
+      "creator": "Jafar Panahi",
+      "year": "2022"
     },
     {
       "title": "그랜드 투어",
@@ -178,6 +178,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "지하실의 멜로디",
       "creator": "Henri Verneuil",
       "year": "1963"
+    },
+    {
+      "title": "사형대의 엘리베이터",
+      "creator": "Louis Malle",
+      "year": "1958"
     },
     {
       "title": "소매치기",
@@ -218,11 +223,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "절멸의 천사",
       "creator": "Luis Buñuel",
       "year": "1962"
-    },
-    {
-      "title": "그리고 삶은 계속된다",
-      "creator": "Abbas Kiarostami",
-      "year": "1991"
     },
     {
       "title": "큐어",
@@ -280,6 +280,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2024"
     },
     {
+      "title": "제자리에 있는 건 없다",
+      "creator": "Burak ÇEVIK",
+      "year": "2024"
+    },
+    {
       "title": "경험",
       "creator": "Abbas Kiarostami",
       "year": "1973"
@@ -293,6 +298,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "여행자",
       "creator": "Abbas Kiarostami",
       "year": "1974"
+    },
+    {
+      "title": "내 친구의 집은 어디인가",
+      "creator": "Abbas Kiarostami",
+      "year": "1987"
     },
     {
       "title": "올리브 나무 사이로",
@@ -348,6 +358,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "남쪽",
       "creator": "Víctor Erice",
       "year": "1983"
+    },
+    {
+      "title": "운디네",
+      "creator": "Christian Petzold",
+      "year": "2020"
     },
     {
       "title": "트랜짓",
@@ -458,11 +473,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "머스트 비 헤븐",
       "creator": "Elia Suleiman",
       "year": "2019"
-    },
-    {
-      "title": "중국식 룰렛",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1976"
     },
     {
       "title": "성스러운 창녀를 주목하라",
