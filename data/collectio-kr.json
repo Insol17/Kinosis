@@ -2,7 +2,7 @@
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-15T14:42:17.654Z",
+  "updatedAt": "2026-12-16T08:56:45.071Z",
   "entries": [
     {
       "title": "홀리 모터스",
@@ -41,12 +41,12 @@
     },
     {
       "title": "뼈",
-      "creator": "Pedro Costa",
+      "creator": "페드로 코스타",
       "year": "1997"
     },
     {
       "title": "용암의 집",
-      "creator": "Pedro Costa",
+      "creator": "페드로 코스타",
       "year": "1994"
     },
     {
@@ -90,14 +90,14 @@
       "year": "1966"
     },
     {
-      "title": "피닉스",
-      "creator": "Christian Petzold",
-      "year": "2014"
+      "title": "클로즈 유어 아이즈",
+      "creator": "Victor Erice",
+      "year": "2023"
     },
     {
-      "title": "국외자들",
-      "creator": "Jean Luc Godard",
-      "year": "1964"
+      "title": "유령",
+      "creator": "Christian Petzold",
+      "year": "2005"
     },
     {
       "title": "리버풀",
@@ -105,19 +105,24 @@
       "year": "2008"
     },
     {
-      "title": "중국식 룰렛",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1976"
+      "title": "라탈랑트",
+      "creator": "Jean Vigo",
+      "year": "1934"
     },
     {
-      "title": "와서 직접 봐봐",
-      "creator": "Jonas Trueba",
-      "year": "2022"
+      "title": "중국여인",
+      "creator": "Jean Luc Godard",
+      "year": "1967"
     },
     {
       "title": "그리고 삶은 계속된다",
       "creator": "Abbas Kiarostami",
       "year": "1991"
+    },
+    {
+      "title": "세 가지 색: 블루",
+      "creator": "Krzysztof Kieslowski",
+      "year": "1993"
     },
     {
       "title": "게임의 규칙",
@@ -128,6 +133,11 @@
       "title": "자전거 도둑",
       "creator": "Vittorio De Sica",
       "year": "1948"
+    },
+    {
+      "title": "국외자들",
+      "creator": "Jean Luc Godard",
+      "year": "1964"
     },
     {
       "title": "주말",
@@ -152,11 +162,6 @@
     {
       "title": "어파이어",
       "creator": "Christian Petzold",
-      "year": "2023"
-    },
-    {
-      "title": "클로즈 유어 아이즈",
-      "creator": "Victor Erice",
       "year": "2023"
     },
     {
@@ -198,11 +203,6 @@
       "title": "우리의 환대",
       "creator": "Our Hospitality",
       "year": "1923"
-    },
-    {
-      "title": "라탈랑트",
-      "creator": "Jean Vigo",
-      "year": "1934"
     },
     {
       "title": "토니",
@@ -335,11 +335,6 @@
       "year": "1953"
     },
     {
-      "title": "세 가지 색: 블루",
-      "creator": "Krzysztof Kieslowski",
-      "year": "1993"
-    },
-    {
       "title": "5월 이후",
       "creator": "Olivier Assayas",
       "year": "2012"
@@ -365,6 +360,11 @@
       "year": "2020"
     },
     {
+      "title": "피닉스",
+      "creator": "Christian Petzold",
+      "year": "2014"
+    },
+    {
       "title": "트랜짓",
       "creator": "Christian Petzold",
       "year": "2018"
@@ -388,11 +388,6 @@
       "title": "내가 속한 나라",
       "creator": "Christian Petzold",
       "year": "2000"
-    },
-    {
-      "title": "유령",
-      "creator": "Christian Petzold",
-      "year": "2005"
     },
     {
       "title": "볼프스부르크",
@@ -473,6 +468,11 @@
       "title": "머스트 비 헤븐",
       "creator": "Elia Suleiman",
       "year": "2019"
+    },
+    {
+      "title": "중국식 룰렛",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1976"
     },
     {
       "title": "성스러운 창녀를 주목하라",
