@@ -429,7 +429,7 @@ window.KINOSIS_CURATIONS = {
             "runtime": 99,
             "overview": "열네 살 소년 앙트완은 마음 둘 곳이 없다. 엄마와 새아버지는 앙트완에게 무관심하고, 딱히 말썽을 피우려 한 것도 아닌데 학교에선 선생님에게 문제 학생으로 찍혀버렸다. 유일한 위안은 가장 친한 친구 르네와 함께 학교를 빼먹고 영화관에 가거나 거리를 돌아다니는 것. 숙제를 빼먹고, 무단 결석을 하는 등 갑갑한 현실을 벗어나고자 사소한 일탈을 일삼던 앙트완은 급기야 쪽지를 남긴 채 가출하고 가벼운 범죄를 저지르지만 냉혹한 어른들의 세상에서 그가 원하는 자유는 점점 멀어지기만 하는데...",
             "posterUrl": "https://image.tmdb.org/t/p/w500/dhr6UkJugFMTvr1p51l0iHlo9lf.jpg",
-            "backdropUrl": "https://image.tmdb.org/t/p/w1280/9w0Kk8Sleb4tkCFEUcvibMzaa16.jpg",
+            "backdropUrl": "https://image.tmdb.org/t/p/w1280/ebRB1IVvJEL6GsJAKNDITBTAgLC.jpg",
             "source": "programme-snapshot",
             "detailLoaded": false
           }
@@ -1291,7 +1291,7 @@ window.KINOSIS_CURATIONS = {
             "detailLoaded": false
           }
         ],
-        "snapshotGeneratedAt": "2026-12-10T09:52:49.206Z"
+        "snapshotGeneratedAt": "2026-12-17T01:52:41.205Z"
       },
       "movies": [
         {
@@ -1776,7 +1776,7 @@ window.KINOSIS_CURATIONS = {
             "detailLoaded": false
           }
         ],
-        "snapshotGeneratedAt": "2026-12-10T09:52:49.226Z"
+        "snapshotGeneratedAt": "2026-12-17T01:52:41.276Z"
       },
       "movies": [
         {
@@ -2189,7 +2189,7 @@ window.KINOSIS_CURATIONS = {
             "detailLoaded": false
           }
         ],
-        "snapshotGeneratedAt": "2026-12-10T09:52:49.189Z"
+        "snapshotGeneratedAt": "2026-12-17T01:52:41.123Z"
       },
       "movies": [
         {
@@ -2428,7 +2428,7 @@ window.KINOSIS_CURATIONS = {
             "runtime": 0,
             "overview": "",
             "posterUrl": "https://image.tmdb.org/t/p/w500/mqK1qQGQ0h3SxxMTAcO31lslvUq.jpg",
-            "backdropUrl": "https://image.tmdb.org/t/p/w1280/dStrcaE2Q2A0JR6pGtnHaO5fq2D.jpg",
+            "backdropUrl": "https://image.tmdb.org/t/p/w1280/oXYHQVl4SQ38Fy7lVHK3TL2E7If.jpg",
             "source": "director-snapshot",
             "detailLoaded": false
           },
@@ -2613,7 +2613,7 @@ window.KINOSIS_CURATIONS = {
             "detailLoaded": false
           }
         ],
-        "snapshotGeneratedAt": "2026-12-10T09:52:49.149Z"
+        "snapshotGeneratedAt": "2026-12-17T01:52:41.020Z"
       },
       "movies": [
         {
