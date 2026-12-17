@@ -2,7 +2,7 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-16T08:56:45.071Z",
+  "updatedAt": "2026-12-17T00:57:41.756Z",
   "entries": [
     {
       "title": "홀리 모터스",
@@ -51,7 +51,7 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
     },
     {
       "title": "피",
-      "creator": "Pedro Costa",
+      "creator": "페드로 코스타",
       "year": "1989"
     },
     {
@@ -90,19 +90,19 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1966"
     },
     {
-      "title": "클로즈 유어 아이즈",
-      "creator": "Victor Erice",
-      "year": "2023"
-    },
-    {
-      "title": "유령",
-      "creator": "Christian Petzold",
-      "year": "2005"
-    },
-    {
       "title": "리버풀",
       "creator": "Lisandro Alonso",
       "year": "2008"
+    },
+    {
+      "title": "벌집의 정령",
+      "creator": "Victor Erice",
+      "year": "1973"
+    },
+    {
+      "title": "이제 다시 시작하려고 해",
+      "creator": "Jonas Trueba",
+      "year": "2024"
     },
     {
       "title": "라탈랑트",
@@ -110,19 +110,24 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1934"
     },
     {
-      "title": "중국여인",
-      "creator": "Jean Luc Godard",
-      "year": "1967"
-    },
-    {
-      "title": "그리고 삶은 계속된다",
+      "title": "경험",
       "creator": "Abbas Kiarostami",
-      "year": "1991"
+      "year": "1973"
     },
     {
       "title": "세 가지 색: 블루",
       "creator": "Krzysztof Kieslowski",
       "year": "1993"
+    },
+    {
+      "title": "21번가의 살인자",
+      "creator": "Henri-Georges Clouzot",
+      "year": "1942"
+    },
+    {
+      "title": "도레미파 소녀의 피가 끓는다",
+      "creator": "Kiyoshi Kurosawa",
+      "year": "1985"
     },
     {
       "title": "게임의 규칙",
@@ -162,6 +167,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
     {
       "title": "어파이어",
       "creator": "Christian Petzold",
+      "year": "2023"
+    },
+    {
+      "title": "클로즈 유어 아이즈",
+      "creator": "Victor Erice",
       "year": "2023"
     },
     {
@@ -225,6 +235,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1962"
     },
     {
+      "title": "그리고 삶은 계속된다",
+      "creator": "Abbas Kiarostami",
+      "year": "1991"
+    },
+    {
       "title": "큐어",
       "creator": "Kiyoshi Kurosawa",
       "year": "1997"
@@ -285,11 +300,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2024"
     },
     {
-      "title": "경험",
-      "creator": "Abbas Kiarostami",
-      "year": "1973"
-    },
-    {
       "title": "결혼식을 위한 양복",
       "creator": "Abbas Kiarostami",
       "year": "1974"
@@ -345,11 +355,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2022"
     },
     {
-      "title": "벌집의 정령",
-      "creator": "Victor Erice",
-      "year": "1973"
-    },
-    {
       "title": "남쪽",
       "creator": "Víctor Erice",
       "year": "1983"
@@ -388,6 +393,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "내가 속한 나라",
       "creator": "Christian Petzold",
       "year": "2000"
+    },
+    {
+      "title": "유령",
+      "creator": "Christian Petzold",
+      "year": "2005"
     },
     {
       "title": "볼프스부르크",
