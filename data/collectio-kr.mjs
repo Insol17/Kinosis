@@ -2,7 +2,7 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-17T22:52:46.582Z",
+  "updatedAt": "2026-12-18T22:52:23.504Z",
   "entries": [
     {
       "title": "홀리 모터스",
@@ -38,6 +38,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "달콤한 인생",
       "creator": "Federico Fellini",
       "year": "1960"
+    },
+    {
+      "title": "두 검사",
+      "creator": "세르히 로즈니차",
+      "year": "2025"
     },
     {
       "title": "뼈",
@@ -85,24 +90,14 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1962"
     },
     {
-      "title": "당나귀 발타자르",
+      "title": "벌집의 정령",
+      "creator": "Victor Erice",
+      "year": "1973"
+    },
+    {
+      "title": "호수의 란슬롯",
       "creator": "Robert Bresson",
-      "year": "1966"
-    },
-    {
-      "title": "두 검사",
-      "creator": "세르히 로즈니차",
-      "year": "2025"
-    },
-    {
-      "title": "텐",
-      "creator": "Abbas Kiarostami",
-      "year": "2002"
-    },
-    {
-      "title": "국외자들",
-      "creator": "Jean Luc Godard",
-      "year": "1964"
+      "year": "1974"
     },
     {
       "title": "키메라",
@@ -110,14 +105,9 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2023"
     },
     {
-      "title": "피닉스",
+      "title": "운디네",
       "creator": "Christian Petzold",
-      "year": "2014"
-    },
-    {
-      "title": "트랜짓",
-      "creator": "Christian Petzold",
-      "year": "2018"
+      "year": "2020"
     },
     {
       "title": "게임의 규칙",
@@ -128,6 +118,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "자전거 도둑",
       "creator": "Vittorio De Sica",
       "year": "1948"
+    },
+    {
+      "title": "국외자들",
+      "creator": "Jean Luc Godard",
+      "year": "1964"
     },
     {
       "title": "주말",
@@ -315,6 +310,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1997"
     },
     {
+      "title": "텐",
+      "creator": "Abbas Kiarostami",
+      "year": "2002"
+    },
+    {
       "title": "사랑을 카피하다",
       "creator": "Abbas Kiarostami",
       "year": "2010"
@@ -345,19 +345,19 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2022"
     },
     {
-      "title": "벌집의 정령",
-      "creator": "Victor Erice",
-      "year": "1973"
-    },
-    {
       "title": "남쪽",
       "creator": "Víctor Erice",
       "year": "1983"
     },
     {
-      "title": "운디네",
+      "title": "피닉스",
       "creator": "Christian Petzold",
-      "year": "2020"
+      "year": "2014"
+    },
+    {
+      "title": "트랜짓",
+      "creator": "Christian Petzold",
+      "year": "2018"
     },
     {
       "title": "바바라",
