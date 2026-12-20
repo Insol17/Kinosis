@@ -2,7 +2,7 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-19T22:17:18.484Z",
+  "updatedAt": "2026-12-20T22:32:39.475Z",
   "entries": [
     {
       "title": "홀리 모터스",
@@ -90,39 +90,39 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1962"
     },
     {
-      "title": "불안은 영혼을 잠식한다",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1974"
-    },
-    {
-      "title": "무셰트",
-      "creator": "Robert Bresson",
-      "year": "1967"
-    },
-    {
-      "title": "올리브 나무 사이로",
-      "creator": "Abbas Kiarostami",
-      "year": "1991"
-    },
-    {
-      "title": "키메라",
-      "creator": "Alice Rohrwacher",
-      "year": "2023"
-    },
-    {
-      "title": "어파이어",
-      "creator": "Christian Petzold",
-      "year": "2023"
-    },
-    {
       "title": "벌집의 정령",
       "creator": "Victor Erice",
       "year": "1973"
     },
     {
-      "title": "트랜짓",
+      "title": "클로즈 유어 아이즈",
+      "creator": "Victor Erice",
+      "year": "2023"
+    },
+    {
+      "title": "피닉스",
       "creator": "Christian Petzold",
-      "year": "2018"
+      "year": "2014"
+    },
+    {
+      "title": "불안은 영혼을 잠식한다",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1974"
+    },
+    {
+      "title": "파일럿",
+      "creator": "Christian Petzold",
+      "year": "1995"
+    },
+    {
+      "title": "절멸의 천사",
+      "creator": "Luis Buñuel",
+      "year": "1962"
+    },
+    {
+      "title": "남쪽",
+      "creator": "Víctor Erice",
+      "year": "1983"
     },
     {
       "title": "게임의 규칙",
@@ -155,8 +155,13 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1979"
     },
     {
-      "title": "클로즈 유어 아이즈",
-      "creator": "Victor Erice",
+      "title": "어파이어",
+      "creator": "Christian Petzold",
+      "year": "2023"
+    },
+    {
+      "title": "키메라",
+      "creator": "Alice Rohrwacher",
       "year": "2023"
     },
     {
@@ -213,11 +218,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "사형수 탈옥하다",
       "creator": "Robert Bresson",
       "year": "1956"
-    },
-    {
-      "title": "절멸의 천사",
-      "creator": "Luis Buñuel",
-      "year": "1962"
     },
     {
       "title": "그리고 삶은 계속된다",
@@ -305,6 +305,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1987"
     },
     {
+      "title": "올리브 나무 사이로",
+      "creator": "Abbas Kiarostami",
+      "year": "1991"
+    },
+    {
       "title": "체리 향기",
       "creator": "Abbas Kiarostami",
       "year": "1997"
@@ -345,19 +350,14 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2022"
     },
     {
-      "title": "남쪽",
-      "creator": "Víctor Erice",
-      "year": "1983"
-    },
-    {
       "title": "운디네",
       "creator": "Christian Petzold",
       "year": "2020"
     },
     {
-      "title": "피닉스",
+      "title": "트랜짓",
       "creator": "Christian Petzold",
-      "year": "2014"
+      "year": "2018"
     },
     {
       "title": "바바라",
@@ -398,11 +398,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "페트라",
       "creator": "Christian Petzold",
       "year": "1998"
-    },
-    {
-      "title": "파일럿",
-      "creator": "Christian Petzold",
-      "year": "1995"
     },
     {
       "title": "피카소의 비밀",
