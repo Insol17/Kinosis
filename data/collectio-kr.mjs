@@ -2,7 +2,7 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-20T22:32:39.475Z",
+  "updatedAt": "2026-12-22T01:35:15.779Z",
   "entries": [
     {
       "title": "홀리 모터스",
@@ -90,39 +90,44 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1962"
     },
     {
-      "title": "벌집의 정령",
-      "creator": "Victor Erice",
-      "year": "1973"
-    },
-    {
-      "title": "클로즈 유어 아이즈",
-      "creator": "Victor Erice",
-      "year": "2023"
-    },
-    {
-      "title": "피닉스",
-      "creator": "Christian Petzold",
-      "year": "2014"
-    },
-    {
-      "title": "불안은 영혼을 잠식한다",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1974"
-    },
-    {
-      "title": "파일럿",
-      "creator": "Christian Petzold",
-      "year": "1995"
-    },
-    {
       "title": "절멸의 천사",
       "creator": "Luis Buñuel",
       "year": "1962"
     },
     {
-      "title": "남쪽",
-      "creator": "Víctor Erice",
-      "year": "1983"
+      "title": "라탈랑트",
+      "creator": "Jean Vigo",
+      "year": "1934"
+    },
+    {
+      "title": "주말",
+      "creator": "Jean Luc Godard",
+      "year": "1967"
+    },
+    {
+      "title": "내 친구의 집은 어디인가",
+      "creator": "Abbas Kiarostami",
+      "year": "1987"
+    },
+    {
+      "title": "올리브 나무 사이로",
+      "creator": "Abbas Kiarostami",
+      "year": "1991"
+    },
+    {
+      "title": "텐",
+      "creator": "Abbas Kiarostami",
+      "year": "2002"
+    },
+    {
+      "title": "그리고 삶은 계속된다",
+      "creator": "Abbas Kiarostami",
+      "year": "1991"
+    },
+    {
+      "title": "무셰트",
+      "creator": "Robert Bresson",
+      "year": "1967"
     },
     {
       "title": "게임의 규칙",
@@ -140,14 +145,14 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1964"
     },
     {
-      "title": "주말",
-      "creator": "Jean Luc Godard",
-      "year": "1967"
-    },
-    {
       "title": "사계절의 상인",
       "creator": "Rainer Werner Fassbinder",
       "year": "1972"
+    },
+    {
+      "title": "불안은 영혼을 잠식한다",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1974"
     },
     {
       "title": "마리아 브라운의 결혼",
@@ -157,6 +162,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
     {
       "title": "어파이어",
       "creator": "Christian Petzold",
+      "year": "2023"
+    },
+    {
+      "title": "클로즈 유어 아이즈",
+      "creator": "Victor Erice",
       "year": "2023"
     },
     {
@@ -200,11 +210,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1923"
     },
     {
-      "title": "라탈랑트",
-      "creator": "Jean Vigo",
-      "year": "1934"
-    },
-    {
       "title": "토니",
       "creator": "Jean Renoir",
       "year": "1935"
@@ -218,11 +223,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "사형수 탈옥하다",
       "creator": "Robert Bresson",
       "year": "1956"
-    },
-    {
-      "title": "그리고 삶은 계속된다",
-      "creator": "Abbas Kiarostami",
-      "year": "1991"
     },
     {
       "title": "큐어",
@@ -300,24 +300,9 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1974"
     },
     {
-      "title": "내 친구의 집은 어디인가",
-      "creator": "Abbas Kiarostami",
-      "year": "1987"
-    },
-    {
-      "title": "올리브 나무 사이로",
-      "creator": "Abbas Kiarostami",
-      "year": "1991"
-    },
-    {
       "title": "체리 향기",
       "creator": "Abbas Kiarostami",
       "year": "1997"
-    },
-    {
-      "title": "텐",
-      "creator": "Abbas Kiarostami",
-      "year": "2002"
     },
     {
       "title": "사랑을 카피하다",
@@ -350,9 +335,24 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2022"
     },
     {
+      "title": "벌집의 정령",
+      "creator": "Victor Erice",
+      "year": "1973"
+    },
+    {
+      "title": "남쪽",
+      "creator": "Víctor Erice",
+      "year": "1983"
+    },
+    {
       "title": "운디네",
       "creator": "Christian Petzold",
       "year": "2020"
+    },
+    {
+      "title": "피닉스",
+      "creator": "Christian Petzold",
+      "year": "2014"
     },
     {
       "title": "트랜짓",
@@ -398,6 +398,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "페트라",
       "creator": "Christian Petzold",
       "year": "1998"
+    },
+    {
+      "title": "파일럿",
+      "creator": "Christian Petzold",
+      "year": "1995"
     },
     {
       "title": "피카소의 비밀",
