@@ -2,7 +2,7 @@
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-22T23:52:51.059Z",
+  "updatedAt": "2026-12-23T23:45:28.743Z",
   "entries": [
     {
       "title": "홀리 모터스",
@@ -38,6 +38,11 @@
       "title": "달콤한 인생",
       "creator": "Federico Fellini",
       "year": "1960"
+    },
+    {
+      "title": "그림자 군단(공개 예정)",
+      "creator": "장 피에르 멜빌",
+      "year": "1969"
     },
     {
       "title": "두 검사",
@@ -85,24 +90,24 @@
       "year": "1983"
     },
     {
-      "title": "잔다르크의 재판",
+      "title": "벌집의 정령",
+      "creator": "Victor Erice",
+      "year": "1973"
+    },
+    {
+      "title": "남쪽",
+      "creator": "Víctor Erice",
+      "year": "1983"
+    },
+    {
+      "title": "여자 없는 세상",
+      "creator": "Guillaume Brac",
+      "year": "2011"
+    },
+    {
+      "title": "당나귀 발타자르",
       "creator": "Robert Bresson",
-      "year": "1962"
-    },
-    {
-      "title": "키메라",
-      "creator": "Alice Rohrwacher",
-      "year": "2023"
-    },
-    {
-      "title": "라탈랑트",
-      "creator": "Jean Vigo",
-      "year": "1934"
-    },
-    {
-      "title": "게임의 규칙",
-      "creator": "Jean Renoir",
-      "year": "1939"
+      "year": "1966"
     },
     {
       "title": "텐",
@@ -110,19 +115,14 @@
       "year": "2002"
     },
     {
-      "title": "피닉스",
-      "creator": "Christian Petzold",
-      "year": "2014"
+      "title": "키메라",
+      "creator": "Alice Rohrwacher",
+      "year": "2023"
     },
     {
-      "title": "불안은 영혼을 잠식한다",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1974"
-    },
-    {
-      "title": "휴머니티",
-      "creator": "Bruno Dumont",
-      "year": "1999"
+      "title": "게임의 규칙",
+      "creator": "Jean Renoir",
+      "year": "1939"
     },
     {
       "title": "자전거 도둑",
@@ -143,6 +143,11 @@
       "title": "사계절의 상인",
       "creator": "Rainer Werner Fassbinder",
       "year": "1972"
+    },
+    {
+      "title": "불안은 영혼을 잠식한다",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1974"
     },
     {
       "title": "마리아 브라운의 결혼",
@@ -193,6 +198,11 @@
       "title": "우리의 환대",
       "creator": "Our Hospitality",
       "year": "1923"
+    },
+    {
+      "title": "라탈랑트",
+      "creator": "Jean Vigo",
+      "year": "1934"
     },
     {
       "title": "토니",
@@ -340,19 +350,14 @@
       "year": "2022"
     },
     {
-      "title": "벌집의 정령",
-      "creator": "Victor Erice",
-      "year": "1973"
-    },
-    {
-      "title": "남쪽",
-      "creator": "Víctor Erice",
-      "year": "1983"
-    },
-    {
       "title": "운디네",
       "creator": "Christian Petzold",
       "year": "2020"
+    },
+    {
+      "title": "피닉스",
+      "creator": "Christian Petzold",
+      "year": "2014"
     },
     {
       "title": "트랜짓",
@@ -438,6 +443,11 @@
       "title": "더 원더스",
       "creator": "Alice Rohrwacher",
       "year": "2014"
+    },
+    {
+      "title": "휴머니티",
+      "creator": "Bruno Dumont",
+      "year": "1999"
     },
     {
       "title": "베로니카의 이중생활",
