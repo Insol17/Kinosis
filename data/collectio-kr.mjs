@@ -2,8 +2,88 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-23T23:45:28.743Z",
+  "updatedAt": "2026-12-24T23:34:17.315Z",
   "entries": [
+    {
+      "title": "셜록 주니어",
+      "creator": "Sherlock Jr.",
+      "year": "1924"
+    },
+    {
+      "title": "프렌치 캉캉",
+      "creator": "Jean Renoir",
+      "year": "1955"
+    },
+    {
+      "title": "페트라 폰 칸트의 쓰디쓴 눈물",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1971"
+    },
+    {
+      "title": "여자 없는 세상",
+      "creator": "Guillaume Brac",
+      "year": "2011"
+    },
+    {
+      "title": "노래하는 여자, 노래하지 않는 여자",
+      "creator": "Agnes Varda",
+      "year": "1977"
+    },
+    {
+      "title": "21번가의 살인자",
+      "creator": "Henri-Georges Clouzot",
+      "year": "1942"
+    },
+    {
+      "title": "도레미파 소녀의 피가 끓는다",
+      "creator": "Kiyoshi Kurosawa",
+      "year": "1985"
+    },
+    {
+      "title": "그림자 군단",
+      "creator": "장 피에르 멜빌",
+      "year": "1969"
+    },
+    {
+      "title": "두 검사",
+      "creator": "세르히 로즈니차",
+      "year": "2025"
+    },
+    {
+      "title": "뼈",
+      "creator": "페드로 코스타",
+      "year": "1997"
+    },
+    {
+      "title": "용암의 집",
+      "creator": "페드로 코스타",
+      "year": "1994"
+    },
+    {
+      "title": "피",
+      "creator": "페드로 코스타",
+      "year": "1989"
+    },
+    {
+      "title": "콘티넨탈 '25",
+      "creator": "Radu Jude",
+      "year": "2025"
+    },
+    {
+      "title": "행복한 라짜로",
+      "creator": "Alice Rohrwacher",
+      "year": "2019"
+    },
+    {
+      "title": "미러 넘버 3",
+      "creator": "Christian Petzold",
+      "year": "2025"
+    },
+    {
+      "title": "돈",
+      "creator": "Robert Bresson",
+      "year": "1983"
+    },
     {
       "title": "홀리 모터스",
       "creator": "Leos Carax",
@@ -40,84 +120,14 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1960"
     },
     {
-      "title": "그림자 군단(공개 예정)",
-      "creator": "장 피에르 멜빌",
-      "year": "1969"
+      "title": "절멸의 천사",
+      "creator": "Luis Buñuel",
+      "year": "1962"
     },
     {
-      "title": "두 검사",
-      "creator": "세르히 로즈니차",
-      "year": "2025"
-    },
-    {
-      "title": "뼈",
-      "creator": "페드로 코스타",
-      "year": "1997"
-    },
-    {
-      "title": "용암의 집",
-      "creator": "페드로 코스타",
-      "year": "1994"
-    },
-    {
-      "title": "피",
-      "creator": "페드로 코스타",
-      "year": "1989"
-    },
-    {
-      "title": "콘티넨탈 '25",
-      "creator": "Radu Jude",
-      "year": "2025"
-    },
-    {
-      "title": "행복한 라짜로",
-      "creator": "Alice Rohrwacher",
-      "year": "2019"
-    },
-    {
-      "title": "셜록 주니어",
-      "creator": "Sherlock Jr.",
-      "year": "1924"
-    },
-    {
-      "title": "미러 넘버 3",
-      "creator": "Christian Petzold",
-      "year": "2025"
-    },
-    {
-      "title": "돈",
-      "creator": "Robert Bresson",
-      "year": "1983"
-    },
-    {
-      "title": "벌집의 정령",
-      "creator": "Victor Erice",
-      "year": "1973"
-    },
-    {
-      "title": "남쪽",
-      "creator": "Víctor Erice",
-      "year": "1983"
-    },
-    {
-      "title": "여자 없는 세상",
-      "creator": "Guillaume Brac",
-      "year": "2011"
-    },
-    {
-      "title": "당나귀 발타자르",
-      "creator": "Robert Bresson",
-      "year": "1966"
-    },
-    {
-      "title": "텐",
+      "title": "내 친구의 집은 어디인가",
       "creator": "Abbas Kiarostami",
-      "year": "2002"
-    },
-    {
-      "title": "키메라",
-      "creator": "Alice Rohrwacher",
-      "year": "2023"
+      "year": "1987"
     },
     {
       "title": "게임의 규칙",
@@ -162,6 +172,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
     {
       "title": "클로즈 유어 아이즈",
       "creator": "Victor Erice",
+      "year": "2023"
+    },
+    {
+      "title": "키메라",
+      "creator": "Alice Rohrwacher",
       "year": "2023"
     },
     {
@@ -218,11 +233,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "사형수 탈옥하다",
       "creator": "Robert Bresson",
       "year": "1956"
-    },
-    {
-      "title": "절멸의 천사",
-      "creator": "Luis Buñuel",
-      "year": "1962"
     },
     {
       "title": "그리고 삶은 계속된다",
@@ -305,11 +315,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1974"
     },
     {
-      "title": "내 친구의 집은 어디인가",
-      "creator": "Abbas Kiarostami",
-      "year": "1987"
-    },
-    {
       "title": "올리브 나무 사이로",
       "creator": "Abbas Kiarostami",
       "year": "1991"
@@ -318,6 +323,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "체리 향기",
       "creator": "Abbas Kiarostami",
       "year": "1997"
+    },
+    {
+      "title": "텐",
+      "creator": "Abbas Kiarostami",
+      "year": "2002"
     },
     {
       "title": "사랑을 카피하다",
@@ -348,6 +358,16 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "생토메르",
       "creator": "Alice Diop",
       "year": "2022"
+    },
+    {
+      "title": "벌집의 정령",
+      "creator": "Victor Erice",
+      "year": "1973"
+    },
+    {
+      "title": "남쪽",
+      "creator": "Víctor Erice",
+      "year": "1983"
     },
     {
       "title": "운디네",
@@ -410,104 +430,9 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1995"
     },
     {
-      "title": "피카소의 비밀",
-      "creator": "Henri-Georges Clouzot",
-      "year": "1956"
-    },
-    {
-      "title": "우리는 함께 늙지 않는다",
-      "creator": "Maurice Pialat",
-      "year": "1972"
-    },
-    {
       "title": "프랑스",
       "creator": "Bruno Dumont",
       "year": "2021"
-    },
-    {
-      "title": "비리디아나",
-      "creator": "Luis Buñuel",
-      "year": "1961"
-    },
-    {
-      "title": "세 가지 색: 레드",
-      "creator": "Krzysztof Kieslowski",
-      "year": "1994"
-    },
-    {
-      "title": "R.M.N.",
-      "creator": "Cristian Mungiu",
-      "year": "2022"
-    },
-    {
-      "title": "더 원더스",
-      "creator": "Alice Rohrwacher",
-      "year": "2014"
-    },
-    {
-      "title": "휴머니티",
-      "creator": "Bruno Dumont",
-      "year": "1999"
-    },
-    {
-      "title": "베로니카의 이중생활",
-      "creator": "Krzysztof Kieslowski",
-      "year": "1991"
-    },
-    {
-      "title": "플랑드르",
-      "creator": "Bruno Dumont",
-      "year": "2006"
-    },
-    {
-      "title": "트웬티나인 팜스",
-      "creator": "Bruno Dumont",
-      "year": "2003"
-    },
-    {
-      "title": "머스트 비 헤븐",
-      "creator": "Elia Suleiman",
-      "year": "2019"
-    },
-    {
-      "title": "중국식 룰렛",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1976"
-    },
-    {
-      "title": "성스러운 창녀를 주목하라",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1971"
-    },
-    {
-      "title": "카젤마허",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1969"
-    },
-    {
-      "title": "페트라 폰 칸트의 쓰디쓴 눈물",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1971"
-    },
-    {
-      "title": "선 위의 세상(1부)",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1973"
-    },
-    {
-      "title": "선 위의 세상(2부)",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1973"
-    },
-    {
-      "title": "폭스와 그의 친구들",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1975"
-    },
-    {
-      "title": "퀴스터스 부인의 천국 여행",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1975"
     },
     {
       "title": "릴 퀸퀸(에피소드 1): 인간 짐승",
@@ -535,9 +460,99 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2009"
     },
     {
+      "title": "플랑드르",
+      "creator": "Bruno Dumont",
+      "year": "2006"
+    },
+    {
+      "title": "트웬티나인 팜스",
+      "creator": "Bruno Dumont",
+      "year": "2003"
+    },
+    {
+      "title": "휴머니티",
+      "creator": "Bruno Dumont",
+      "year": "1999"
+    },
+    {
       "title": "예수의 삶",
       "creator": "Bruno Dumont",
       "year": "1997"
+    },
+    {
+      "title": "피카소의 비밀",
+      "creator": "Henri-Georges Clouzot",
+      "year": "1956"
+    },
+    {
+      "title": "우리는 함께 늙지 않는다",
+      "creator": "Maurice Pialat",
+      "year": "1972"
+    },
+    {
+      "title": "비리디아나",
+      "creator": "Luis Buñuel",
+      "year": "1961"
+    },
+    {
+      "title": "세 가지 색: 레드",
+      "creator": "Krzysztof Kieslowski",
+      "year": "1994"
+    },
+    {
+      "title": "R.M.N.",
+      "creator": "Cristian Mungiu",
+      "year": "2022"
+    },
+    {
+      "title": "더 원더스",
+      "creator": "Alice Rohrwacher",
+      "year": "2014"
+    },
+    {
+      "title": "베로니카의 이중생활",
+      "creator": "Krzysztof Kieslowski",
+      "year": "1991"
+    },
+    {
+      "title": "머스트 비 헤븐",
+      "creator": "Elia Suleiman",
+      "year": "2019"
+    },
+    {
+      "title": "중국식 룰렛",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1976"
+    },
+    {
+      "title": "성스러운 창녀를 주목하라",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1971"
+    },
+    {
+      "title": "카젤마허",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1969"
+    },
+    {
+      "title": "선 위의 세상(1부)",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1973"
+    },
+    {
+      "title": "선 위의 세상(2부)",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1973"
+    },
+    {
+      "title": "폭스와 그의 친구들",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1975"
+    },
+    {
+      "title": "퀴스터스 부인의 천국 여행",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1975"
     },
     {
       "title": "외로운 아내",
