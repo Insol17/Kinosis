@@ -2,7 +2,7 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-24T23:34:17.315Z",
+  "updatedAt": "2026-12-25T23:27:54.404Z",
   "entries": [
     {
       "title": "셜록 주니어",
@@ -120,14 +120,14 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1960"
     },
     {
-      "title": "절멸의 천사",
-      "creator": "Luis Buñuel",
-      "year": "1962"
+      "title": "릴 퀸퀸(에피소드 1): 인간 짐승",
+      "creator": "Bruno Dumont",
+      "year": "2014"
     },
     {
-      "title": "내 친구의 집은 어디인가",
-      "creator": "Abbas Kiarostami",
-      "year": "1987"
+      "title": "남쪽",
+      "creator": "Víctor Erice",
+      "year": "1983"
     },
     {
       "title": "게임의 규칙",
@@ -235,6 +235,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1956"
     },
     {
+      "title": "절멸의 천사",
+      "creator": "Luis Buñuel",
+      "year": "1962"
+    },
+    {
       "title": "그리고 삶은 계속된다",
       "creator": "Abbas Kiarostami",
       "year": "1991"
@@ -315,6 +320,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1974"
     },
     {
+      "title": "내 친구의 집은 어디인가",
+      "creator": "Abbas Kiarostami",
+      "year": "1987"
+    },
+    {
       "title": "올리브 나무 사이로",
       "creator": "Abbas Kiarostami",
       "year": "1991"
@@ -363,11 +373,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "벌집의 정령",
       "creator": "Victor Erice",
       "year": "1973"
-    },
-    {
-      "title": "남쪽",
-      "creator": "Víctor Erice",
-      "year": "1983"
     },
     {
       "title": "운디네",
@@ -433,11 +438,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "프랑스",
       "creator": "Bruno Dumont",
       "year": "2021"
-    },
-    {
-      "title": "릴 퀸퀸(에피소드 1): 인간 짐승",
-      "creator": "Bruno Dumont",
-      "year": "2014"
     },
     {
       "title": "릴 퀸퀸(에피소드 2): 악의 심장부",
