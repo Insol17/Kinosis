@@ -2,7 +2,7 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-25T23:27:54.404Z",
+  "updatedAt": "2026-12-26T22:50:52.239Z",
   "entries": [
     {
       "title": "셜록 주니어",
@@ -120,14 +120,29 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1960"
     },
     {
-      "title": "릴 퀸퀸(에피소드 1): 인간 짐승",
-      "creator": "Bruno Dumont",
-      "year": "2014"
+      "title": "클로즈 유어 아이즈",
+      "creator": "Victor Erice",
+      "year": "2023"
     },
     {
-      "title": "남쪽",
-      "creator": "Víctor Erice",
-      "year": "1983"
+      "title": "트랜짓",
+      "creator": "Christian Petzold",
+      "year": "2018"
+    },
+    {
+      "title": "불안은 영혼을 잠식한다",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1974"
+    },
+    {
+      "title": "휴머니티",
+      "creator": "Bruno Dumont",
+      "year": "1999"
+    },
+    {
+      "title": "바바라",
+      "creator": "Christian Petzold",
+      "year": "2012"
     },
     {
       "title": "게임의 규칙",
@@ -155,11 +170,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1972"
     },
     {
-      "title": "불안은 영혼을 잠식한다",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1974"
-    },
-    {
       "title": "마리아 브라운의 결혼",
       "creator": "Rainer Werner Fassbinder",
       "year": "1979"
@@ -167,11 +177,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
     {
       "title": "어파이어",
       "creator": "Christian Petzold",
-      "year": "2023"
-    },
-    {
-      "title": "클로즈 유어 아이즈",
-      "creator": "Victor Erice",
       "year": "2023"
     },
     {
@@ -375,6 +380,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1973"
     },
     {
+      "title": "남쪽",
+      "creator": "Víctor Erice",
+      "year": "1983"
+    },
+    {
       "title": "운디네",
       "creator": "Christian Petzold",
       "year": "2020"
@@ -383,16 +393,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "피닉스",
       "creator": "Christian Petzold",
       "year": "2014"
-    },
-    {
-      "title": "트랜짓",
-      "creator": "Christian Petzold",
-      "year": "2018"
-    },
-    {
-      "title": "바바라",
-      "creator": "Christian Petzold",
-      "year": "2012"
     },
     {
       "title": "옐라",
@@ -440,6 +440,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2021"
     },
     {
+      "title": "릴 퀸퀸(에피소드 1): 인간 짐승",
+      "creator": "Bruno Dumont",
+      "year": "2014"
+    },
+    {
       "title": "릴 퀸퀸(에피소드 2): 악의 심장부",
       "creator": "Bruno Dumont",
       "year": "2014"
@@ -468,11 +473,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "트웬티나인 팜스",
       "creator": "Bruno Dumont",
       "year": "2003"
-    },
-    {
-      "title": "휴머니티",
-      "creator": "Bruno Dumont",
-      "year": "1999"
     },
     {
       "title": "예수의 삶",
