@@ -2,7 +2,7 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-26T22:50:52.239Z",
+  "updatedAt": "2026-12-29T02:30:19.037Z",
   "entries": [
     {
       "title": "셜록 주니어",
@@ -130,19 +130,19 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2018"
     },
     {
-      "title": "불안은 영혼을 잠식한다",
-      "creator": "Rainer Werner Fassbinder",
+      "title": "주말",
+      "creator": "Jean Luc Godard",
+      "year": "1967"
+    },
+    {
+      "title": "여행자",
+      "creator": "Abbas Kiarostami",
       "year": "1974"
     },
     {
-      "title": "휴머니티",
-      "creator": "Bruno Dumont",
-      "year": "1999"
-    },
-    {
-      "title": "바바라",
-      "creator": "Christian Petzold",
-      "year": "2012"
+      "title": "키메라",
+      "creator": "Alice Rohrwacher",
+      "year": "2023"
     },
     {
       "title": "게임의 규칙",
@@ -160,14 +160,14 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1964"
     },
     {
-      "title": "주말",
-      "creator": "Jean Luc Godard",
-      "year": "1967"
-    },
-    {
       "title": "사계절의 상인",
       "creator": "Rainer Werner Fassbinder",
       "year": "1972"
+    },
+    {
+      "title": "불안은 영혼을 잠식한다",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1974"
     },
     {
       "title": "마리아 브라운의 결혼",
@@ -177,11 +177,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
     {
       "title": "어파이어",
       "creator": "Christian Petzold",
-      "year": "2023"
-    },
-    {
-      "title": "키메라",
-      "creator": "Alice Rohrwacher",
       "year": "2023"
     },
     {
@@ -320,11 +315,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1974"
     },
     {
-      "title": "여행자",
-      "creator": "Abbas Kiarostami",
-      "year": "1974"
-    },
-    {
       "title": "내 친구의 집은 어디인가",
       "creator": "Abbas Kiarostami",
       "year": "1987"
@@ -393,6 +383,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "피닉스",
       "creator": "Christian Petzold",
       "year": "2014"
+    },
+    {
+      "title": "바바라",
+      "creator": "Christian Petzold",
+      "year": "2012"
     },
     {
       "title": "옐라",
@@ -473,6 +468,11 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "트웬티나인 팜스",
       "creator": "Bruno Dumont",
       "year": "2003"
+    },
+    {
+      "title": "휴머니티",
+      "creator": "Bruno Dumont",
+      "year": "1999"
     },
     {
       "title": "예수의 삶",
