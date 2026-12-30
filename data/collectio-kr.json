@@ -2,7 +2,7 @@
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-29T02:30:19.037Z",
+  "updatedAt": "2026-12-30T00:47:50.795Z",
   "entries": [
     {
       "title": "셜록 주니어",
@@ -120,29 +120,34 @@
       "year": "1960"
     },
     {
-      "title": "클로즈 유어 아이즈",
-      "creator": "Victor Erice",
-      "year": "2023"
-    },
-    {
-      "title": "트랜짓",
+      "title": "운디네",
       "creator": "Christian Petzold",
-      "year": "2018"
+      "year": "2020"
     },
     {
-      "title": "주말",
-      "creator": "Jean Luc Godard",
-      "year": "1967"
+      "title": "몽상가의 나흘 밤",
+      "creator": "Robert Bresson",
+      "year": "1971"
     },
     {
-      "title": "여행자",
-      "creator": "Abbas Kiarostami",
+      "title": "불안은 영혼을 잠식한다",
+      "creator": "Rainer Werner Fassbinder",
       "year": "1974"
     },
     {
-      "title": "키메라",
-      "creator": "Alice Rohrwacher",
-      "year": "2023"
+      "title": "보물섬",
+      "creator": "Guillaume Brac",
+      "year": "2018"
+    },
+    {
+      "title": "베로니카의 이중생활",
+      "creator": "Krzysztof Kieslowski",
+      "year": "1991"
+    },
+    {
+      "title": "결혼식을 위한 양복",
+      "creator": "Abbas Kiarostami",
+      "year": "1974"
     },
     {
       "title": "게임의 규칙",
@@ -160,14 +165,14 @@
       "year": "1964"
     },
     {
+      "title": "주말",
+      "creator": "Jean Luc Godard",
+      "year": "1967"
+    },
+    {
       "title": "사계절의 상인",
       "creator": "Rainer Werner Fassbinder",
       "year": "1972"
-    },
-    {
-      "title": "불안은 영혼을 잠식한다",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1974"
     },
     {
       "title": "마리아 브라운의 결혼",
@@ -177,6 +182,16 @@
     {
       "title": "어파이어",
       "creator": "Christian Petzold",
+      "year": "2023"
+    },
+    {
+      "title": "클로즈 유어 아이즈",
+      "creator": "Victor Erice",
+      "year": "2023"
+    },
+    {
+      "title": "키메라",
+      "creator": "Alice Rohrwacher",
       "year": "2023"
     },
     {
@@ -310,7 +325,7 @@
       "year": "1973"
     },
     {
-      "title": "결혼식을 위한 양복",
+      "title": "여행자",
       "creator": "Abbas Kiarostami",
       "year": "1974"
     },
@@ -375,14 +390,14 @@
       "year": "1983"
     },
     {
-      "title": "운디네",
-      "creator": "Christian Petzold",
-      "year": "2020"
-    },
-    {
       "title": "피닉스",
       "creator": "Christian Petzold",
       "year": "2014"
+    },
+    {
+      "title": "트랜짓",
+      "creator": "Christian Petzold",
+      "year": "2018"
     },
     {
       "title": "바바라",
@@ -508,11 +523,6 @@
       "title": "더 원더스",
       "creator": "Alice Rohrwacher",
       "year": "2014"
-    },
-    {
-      "title": "베로니카의 이중생활",
-      "creator": "Krzysztof Kieslowski",
-      "year": "1991"
     },
     {
       "title": "머스트 비 헤븐",
