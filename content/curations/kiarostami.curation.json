@@ -116,19 +116,6 @@
         "overview": ""
       },
       {
-        "id": "149507",
-        "title": "보고서",
-        "originalTitle": "گزارش‎‎",
-        "year": "1977",
-        "releaseDate": "1977-01-01",
-        "director": "아바스 키아로스타미",
-        "directorId": "119294",
-        "runtime": null,
-        "posterUrl": "https://image.tmdb.org/t/p/w500/dYKqtZejNk3OZr59qL2ZyvzC8rZ.jpg",
-        "backdropUrl": "https://image.tmdb.org/t/p/w1280/qab7TVaQmQTB3UYOSiDM4lfJG5v.jpg",
-        "overview": "이 영화는 뇌물을 받는 사람들을 조사하러 다니는 세금징수관의 삶을 다룬다. 그에게는 가정에 문제가 있지만 손을 쓰지도 못하는 신세. 얼마 후 그의 아내가 자살을 시도하는데..."
-      },
-      {
         "id": "281949",
         "title": "کاخ جهان‌نما",
         "originalTitle": "کاخ جهان‌نما",
@@ -153,6 +140,19 @@
         "posterUrl": "https://image.tmdb.org/t/p/w500/8PGInSODGBzSLH9fX04COc0SE05.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/w1280/mp0cjlKtFHcpE8HtRrnFeLiI5Hj.jpg",
         "overview": "압바스 키아로스타미는 이란 청소년지능개발연구소(KANUN)를 통해 아동 교육을 테마로 한 작품을 만들며 본격적으로 영화를 시작했다. 교육 현장에서 일하는 교사들을 인터뷰하며 만든 단편 다큐멘터리."
+      },
+      {
+        "id": "149507",
+        "title": "보고서",
+        "originalTitle": "گزارش‎‎",
+        "year": "1977",
+        "releaseDate": "1977-11-27",
+        "director": "아바스 키아로스타미",
+        "directorId": "119294",
+        "runtime": null,
+        "posterUrl": "https://image.tmdb.org/t/p/w500/dYKqtZejNk3OZr59qL2ZyvzC8rZ.jpg",
+        "backdropUrl": "https://image.tmdb.org/t/p/w1280/qab7TVaQmQTB3UYOSiDM4lfJG5v.jpg",
+        "overview": "이 영화는 뇌물을 받는 사람들을 조사하러 다니는 세금징수관의 삶을 다룬다. 그에게는 가정에 문제가 있지만 손을 쓰지도 못하는 신세. 얼마 후 그의 아내가 자살을 시도하는데..."
       },
       {
         "id": "167129",
@@ -269,7 +269,7 @@
         "runtime": null,
         "posterUrl": "https://image.tmdb.org/t/p/w500/m1Eft0lZha2NFwJ8S8Wp1YrGqR1.jpg",
         "backdropUrl": "https://image.tmdb.org/t/p/w1280/1UpTTMg5l7KQPRdveydtP2EBv8D.jpg",
-        "overview": "테헤란 시 외곽의 톨게이트. 라디오에선 끊임없이 지진의 비극이 흘러나오고 있다, 집과 가족을 잃은 많은 사람들이 구호물자를 기다리고 있으며. 부모를 잃은 수많은 아이들을 입양해줄 것을 호소한다. 1990년 이란을 할퀸 대지진 소식에, 황급히 돌아온 압바스 키아로스타미. 그는 <내 친구의 집은 어디인가>에 출연했던 소년들의 생사를 확인 못해 초조하다. 하지만 코케마을로 가기 위한 도로는 자동차의 행렬로 꽉 막혀있고 길은 어렵기만 하다. 절망이 휩쓸고 간 자리, 그 아이들은 어떻게 되었을까?"
+        "overview": "1990년 이란 북부를 덮친 대지진으로 수많은 마을이 무너진다. 라디오에서 참담한 소식이 쏟아지는 가운데, 한 영화감독이 어린 아들 푸야를 태우고 테헤란을 벗어난다. 몇 해 전 함께 영화를 찍었던 코케르 마을의 소년들이 살아 있는지 확인하기 위해서다. 고속도로는 차들로 꽉 막히고 마을로 이어지던 길은 대부분 사라졌다. 감독은 영화 포스터를 내밀며 만나는 사람마다 길을 묻는다. 무너진 집에서 화분에 물을 주는 사람, 친척을 잃고도 신혼살림을 꾸린 부부, 축구 경기를 보려고 안테나를 세우는 청년이 담담하게 하루를 이어 간다. 코케르가 가까워질수록 길은 더 험하고 가팔라지는데...  \"무너진 길 위에도 내일은 걸어온다\""
       },
       {
         "id": "47104",
@@ -649,7 +649,7 @@
         "overview": ""
       }
     ],
-    "snapshotGeneratedAt": "2026-12-24T01:41:46.548Z"
+    "snapshotGeneratedAt": "2026-12-31T01:50:52.212Z"
   },
   "kind": "director-archive",
   "movies": [
