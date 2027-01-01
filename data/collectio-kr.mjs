@@ -2,42 +2,62 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2026-12-31T00:30:09.126Z",
+  "updatedAt": "2027-01-01T00:47:52.459Z",
   "entries": [
     {
-      "title": "셜록 주니어",
-      "creator": "Sherlock Jr.",
-      "year": "1924"
-    },
-    {
-      "title": "프렌치 캉캉",
+      "title": "게임의 규칙",
       "creator": "Jean Renoir",
-      "year": "1955"
+      "year": "1939"
     },
     {
-      "title": "페트라 폰 칸트의 쓰디쓴 눈물",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1971"
+      "title": "내 친구의 집은 어디인가",
+      "creator": "Abbas Kiarostami",
+      "year": "1987"
     },
     {
-      "title": "여자 없는 세상",
-      "creator": "Guillaume Brac",
-      "year": "2011"
+      "title": "올리브 나무 사이로",
+      "creator": "Abbas Kiarostami",
+      "year": "1991"
     },
     {
-      "title": "노래하는 여자, 노래하지 않는 여자",
-      "creator": "Agnes Varda",
-      "year": "1977"
+      "title": "그리고 삶은 계속된다",
+      "creator": "Abbas Kiarostami",
+      "year": "1991"
     },
     {
-      "title": "21번가의 살인자",
-      "creator": "Henri-Georges Clouzot",
-      "year": "1942"
+      "title": "제너럴",
+      "creator": "The General",
+      "year": "1927"
     },
     {
-      "title": "도레미파 소녀의 피가 끓는다",
-      "creator": "Kiyoshi Kurosawa",
-      "year": "1985"
+      "title": "외로운 아내",
+      "creator": "Satyajit Ray",
+      "year": "1964"
+    },
+    {
+      "title": "당나귀 발타자르",
+      "creator": "Robert Bresson",
+      "year": "1966"
+    },
+    {
+      "title": "녹색광선",
+      "creator": "Eric Rohmer",
+      "year": "1986"
+    },
+    {
+      "title": "행복한 라짜로",
+      "creator": "Alice Rohrwacher",
+      "year": "2019"
+    },
+    {
+      "title": "남쪽",
+      "creator": "Víctor Erice",
+      "year": "1983"
+    },
+    {
+      "title": "피닉스",
+      "creator": "Christian Petzold",
+      "year": "2014"
     },
     {
       "title": "그림자 군단",
@@ -70,9 +90,9 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "2025"
     },
     {
-      "title": "행복한 라짜로",
-      "creator": "Alice Rohrwacher",
-      "year": "2019"
+      "title": "셜록 주니어",
+      "creator": "Sherlock Jr.",
+      "year": "1924"
     },
     {
       "title": "미러 넘버 3",
@@ -85,14 +105,39 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1983"
     },
     {
+      "title": "프렌치 캉캉",
+      "creator": "Jean Renoir",
+      "year": "1955"
+    },
+    {
+      "title": "페트라 폰 칸트의 쓰디쓴 눈물",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1971"
+    },
+    {
+      "title": "여자 없는 세상",
+      "creator": "Guillaume Brac",
+      "year": "2011"
+    },
+    {
+      "title": "노래하는 여자, 노래하지 않는 여자",
+      "creator": "Agnes Varda",
+      "year": "1977"
+    },
+    {
+      "title": "21번가의 살인자",
+      "creator": "Henri-Georges Clouzot",
+      "year": "1942"
+    },
+    {
+      "title": "도레미파 소녀의 피가 끓는다",
+      "creator": "Kiyoshi Kurosawa",
+      "year": "1985"
+    },
+    {
       "title": "홀리 모터스",
       "creator": "Leos Carax",
       "year": "2012"
-    },
-    {
-      "title": "녹색광선",
-      "creator": "Eric Rohmer",
-      "year": "1986"
     },
     {
       "title": "쇼아 1부",
@@ -120,29 +165,24 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1960"
     },
     {
+      "title": "클로즈 유어 아이즈",
+      "creator": "Victor Erice",
+      "year": "2023"
+    },
+    {
+      "title": "어파이어",
+      "creator": "Christian Petzold",
+      "year": "2023"
+    },
+    {
       "title": "불안은 영혼을 잠식한다",
       "creator": "Rainer Werner Fassbinder",
       "year": "1974"
     },
     {
-      "title": "트랜짓",
+      "title": "쿠바 리브레",
       "creator": "Christian Petzold",
-      "year": "2018"
-    },
-    {
-      "title": "절멸의 천사",
-      "creator": "Luis Buñuel",
-      "year": "1962"
-    },
-    {
-      "title": "체리 향기",
-      "creator": "Abbas Kiarostami",
-      "year": "1997"
-    },
-    {
-      "title": "게임의 규칙",
-      "creator": "Jean Renoir",
-      "year": "1939"
+      "year": "1996"
     },
     {
       "title": "자전거 도둑",
@@ -168,16 +208,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "마리아 브라운의 결혼",
       "creator": "Rainer Werner Fassbinder",
       "year": "1979"
-    },
-    {
-      "title": "어파이어",
-      "creator": "Christian Petzold",
-      "year": "2023"
-    },
-    {
-      "title": "클로즈 유어 아이즈",
-      "creator": "Victor Erice",
-      "year": "2023"
     },
     {
       "title": "키메라",
@@ -240,9 +270,9 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1956"
     },
     {
-      "title": "그리고 삶은 계속된다",
-      "creator": "Abbas Kiarostami",
-      "year": "1991"
+      "title": "절멸의 천사",
+      "creator": "Luis Buñuel",
+      "year": "1962"
     },
     {
       "title": "큐어",
@@ -320,14 +350,9 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1974"
     },
     {
-      "title": "내 친구의 집은 어디인가",
+      "title": "체리 향기",
       "creator": "Abbas Kiarostami",
-      "year": "1987"
-    },
-    {
-      "title": "올리브 나무 사이로",
-      "creator": "Abbas Kiarostami",
-      "year": "1991"
+      "year": "1997"
     },
     {
       "title": "텐",
@@ -370,19 +395,14 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "year": "1973"
     },
     {
-      "title": "남쪽",
-      "creator": "Víctor Erice",
-      "year": "1983"
-    },
-    {
       "title": "운디네",
       "creator": "Christian Petzold",
       "year": "2020"
     },
     {
-      "title": "피닉스",
+      "title": "트랜짓",
       "creator": "Christian Petzold",
-      "year": "2014"
+      "year": "2018"
     },
     {
       "title": "바바라",
@@ -413,11 +433,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "볼프스부르크",
       "creator": "Christian Petzold",
       "year": "2003"
-    },
-    {
-      "title": "쿠바 리브레",
-      "creator": "Christian Petzold",
-      "year": "1996"
     },
     {
       "title": "페트라",
@@ -553,11 +568,6 @@ export const COLLECTIO_SNAPSHOT = Object.freeze({
       "title": "퀴스터스 부인의 천국 여행",
       "creator": "Rainer Werner Fassbinder",
       "year": "1975"
-    },
-    {
-      "title": "외로운 아내",
-      "creator": "Satyajit Ray",
-      "year": "1964"
     },
     {
       "title": "대도시",
