@@ -2,7 +2,7 @@
   "version": "0.4.6.6",
   "scope": "homepage",
   "sourceUrl": "https://collectio.co.kr/main/index.jsp",
-  "updatedAt": "2027-01-01T00:47:52.459Z",
+  "updatedAt": "2027-01-02T00:48:20.132Z",
   "entries": [
     {
       "title": "게임의 규칙",
@@ -165,9 +165,14 @@
       "year": "1960"
     },
     {
-      "title": "클로즈 유어 아이즈",
-      "creator": "Victor Erice",
+      "title": "키메라",
+      "creator": "Alice Rohrwacher",
       "year": "2023"
+    },
+    {
+      "title": "소매치기",
+      "creator": "Robert Bresson",
+      "year": "1960"
     },
     {
       "title": "어파이어",
@@ -175,14 +180,14 @@
       "year": "2023"
     },
     {
-      "title": "불안은 영혼을 잠식한다",
-      "creator": "Rainer Werner Fassbinder",
-      "year": "1974"
+      "title": "벌집의 정령",
+      "creator": "Victor Erice",
+      "year": "1973"
     },
     {
-      "title": "쿠바 리브레",
-      "creator": "Christian Petzold",
-      "year": "1996"
+      "title": "프랑스",
+      "creator": "Bruno Dumont",
+      "year": "2021"
     },
     {
       "title": "자전거 도둑",
@@ -205,13 +210,18 @@
       "year": "1972"
     },
     {
+      "title": "불안은 영혼을 잠식한다",
+      "creator": "Rainer Werner Fassbinder",
+      "year": "1974"
+    },
+    {
       "title": "마리아 브라운의 결혼",
       "creator": "Rainer Werner Fassbinder",
       "year": "1979"
     },
     {
-      "title": "키메라",
-      "creator": "Alice Rohrwacher",
+      "title": "클로즈 유어 아이즈",
+      "creator": "Victor Erice",
       "year": "2023"
     },
     {
@@ -233,11 +243,6 @@
       "title": "사형대의 엘리베이터",
       "creator": "Louis Malle",
       "year": "1958"
-    },
-    {
-      "title": "소매치기",
-      "creator": "Robert Bresson",
-      "year": "1960"
     },
     {
       "title": "파리의 도적",
@@ -390,11 +395,6 @@
       "year": "2022"
     },
     {
-      "title": "벌집의 정령",
-      "creator": "Victor Erice",
-      "year": "1973"
-    },
-    {
       "title": "운디네",
       "creator": "Christian Petzold",
       "year": "2020"
@@ -435,6 +435,11 @@
       "year": "2003"
     },
     {
+      "title": "쿠바 리브레",
+      "creator": "Christian Petzold",
+      "year": "1996"
+    },
+    {
       "title": "페트라",
       "creator": "Christian Petzold",
       "year": "1998"
@@ -443,11 +448,6 @@
       "title": "파일럿",
       "creator": "Christian Petzold",
       "year": "1995"
-    },
-    {
-      "title": "프랑스",
-      "creator": "Bruno Dumont",
-      "year": "2021"
     },
     {
       "title": "릴 퀸퀸(에피소드 1): 인간 짐승",
